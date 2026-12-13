@@ -39,6 +39,7 @@ export default function DataUpload({
         <Icon>▣</Icon>
         <div>
           <strong>Nguồn dữ liệu</strong>
+          <span>Văn bản pháp luật và hồ sơ ứng viên</span>
         </div>
       </div>
 
@@ -68,15 +69,15 @@ export default function DataUpload({
         {/* Nút 3: xét hồ sơ - gọi pipeline */}
         <button className="button button-primary" onClick={onEvaluate} disabled={isLoading}>
           {isLoading ? (
-              <>
-                  <span className="spinner"></span>
-                  Đang xét hồ sơ...
-              </>
+            <>
+              <span className="spinner"></span>
+              Đang xét hồ sơ...
+            </>
           ) : (
-              <>
-                  <Icon>✓</Icon>
-                  Xét hồ sơ
-              </>
+            <>
+              <Icon>✓</Icon>
+              Xét hồ sơ
+            </>
           )}
         </button>
       </div>
@@ -100,26 +101,25 @@ export default function DataUpload({
         </span>)}
       </div>
     </div>}
-    
+
     {/* Danh sách hồ sơ ứng viên đã thêm (chỉ hiển thị khi có dữ liệu) */}
     {candidateFiles.length > 0 && <div className="candidate-files">
-        <div className="candidate-files-heading">
-            <strong>
-                <Icon>▧</Icon> Hồ sơ đã thêm ({candidateFiles.length})
-            </strong>
-            <button className="text-button" onClick={onClearCandidateFiles}>
-                Xóa danh sách
-            </button>
-        </div>
+      <div className="candidate-files-heading">
+        <strong>
+          <Icon>▧</Icon> Hồ sơ đã thêm ({candidateFiles.length})
+        </strong>
+        <button className="text-button" onClick={onClearCandidateFiles}>
+          Xóa danh sách
+        </button>
+      </div>
 
-        <div className="file-chips">
-            {candidateFiles.map((file, index) =>
-                <span className="file-chip" key={`${file.name}-${index}`}>
-                    <Icon>▤</Icon> {file.name}
-                </span>
-            )}
-        </div>
+      <div className="file-chips">
+        {candidateFiles.map((file, index) =>
+          <span className="file-chip" key={`${file.name}-${index}`}>
+            <Icon>▤</Icon> {file.name}
+          </span>
+        )}
+      </div>
     </div>}
-
   </>;
 }

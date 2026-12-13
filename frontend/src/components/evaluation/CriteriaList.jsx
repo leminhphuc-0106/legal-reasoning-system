@@ -131,10 +131,10 @@ export default function CriteriaList({
 
   // Các tab lọc
   const tabs = [
-    ["all", `TẤT CẢ (${total})`],
-    ["pass", `ĐẠT (${counts.pass})`],
-    ["fail", `CHƯA ĐẠT (${counts.fail})`],
-    ["pending", `CHƯA RÕ (${counts.pending})`]
+    ["all", `Tất cả (${total})`],
+    ["pass", `Đạt (${counts.pass})`],
+    ["fail", `Chưa đạt (${counts.fail})`],
+    ["pending", `Chưa rõ (${counts.pending})`]
   ];
 
   return (
@@ -217,9 +217,7 @@ export default function CriteriaList({
               </div>
 
               <span className={`status-badge ${item.status}`}>
-                {item.status === "pass"
-                  ? "✓ DAT"
-                  : "× CHUA DAT"}
+                {item.status === "pass" ? "Đạt" : "Chưa đạt"}
               </span>
             </div>
 

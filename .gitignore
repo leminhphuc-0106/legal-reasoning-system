@@ -113,7 +113,7 @@ data_criteria
 
 **/.cache/
 **/huggingface_cache/
-
+mermaid-diagram.png
 result
 
 **/.

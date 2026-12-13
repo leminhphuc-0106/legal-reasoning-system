@@ -35,9 +35,11 @@ async def extract_text_from_pdf_async(pdf_bytes: bytes) -> str:
     )
     
 
-async def chunk_document(criteria_file: Any):
+async def chunk_document(criteria_file: Any, logger=None):
     #Đọc dữ liệu vào từ API gửi
     text = await extract_text_from_pdf_async(criteria_file)
+    if logger:
+        logger.text("BƯỚC 1 - TRÍCH XUẤT VĂN BẢN TỪ PDF", text)
 
     #Chunking theo cấu trúc Điều - Khoản - Điểm
     from app.modules.document_processing import structure_base_chunk, build_structure, context_inheritance
@@ -46,9 +48,13 @@ async def chunk_document(criteria_file: Any):
     for (_, article) in enumerate(articles):
         article = build_structure(article)
         results_chunking.append(article)
+    if logger:
+        logger.json("BƯỚC 2 - PHÂN ĐOẠN THEO ĐIỀU/KHOẢN/ĐIỂM", results_chunking)
 
     #Kế thừa ngữ nghĩa
     text_chunks, article_ids = context_inheritance(results_chunking)
+    if logger:
+        logger.json("BƯỚC 3 - KẾ THỪA NGỮ CẢNH", text_chunks)
     output_path = "./app/result/chunking/results_chunking.json"
     # _save_output(payload=text_chunks, output_file=output_path)
     return text_chunks, article_ids

@@ -1,5 +1,51 @@
 from app.modules.knowlege_graph import load_embedding_model, build_graph, build_name_embeddings, create_vector_index, query_graph
 from app.modules.knowlege_graph import get_embedding_map
+
+
+# Kiểm tra Knowledge Graph hiện tại đã có node Entity hay chưa.
+# Dùng để quyết định có thể tái sử dụng đồ thị thay vì build lại từ đầu.
+def is_graph_ready() -> bool:
+    from app.database.connection import Neo4jConnection
+    neo4j = Neo4jConnection()
+    driver = neo4j.get_driver()
+    if driver is None:
+        return False
+    try:
+        with driver.session() as session:
+            record = session.run(
+                "MATCH (n:Entity) RETURN count(n) AS total"
+            ).single()
+            return bool(record and record["total"] > 0)
+    except Exception as error:
+        print(f"Không kiểm tra được trạng thái Knowledge Graph: {error}")
+        return False
+    finally:
+        driver.close()
+
+
+# Kiểm tra các node Entity đã được tạo embedding (name_embedding) hay chưa.
+# Nếu đã có thì bỏ qua bước tạo embedding lại khi hồ sơ được xét nhiều lần.
+def is_graph_embedding_ready() -> bool:
+    from app.database.connection import Neo4jConnection
+    neo4j = Neo4jConnection()
+    driver = neo4j.get_driver()
+    if driver is None:
+        return False
+    try:
+        with driver.session() as session:
+            record = session.run(
+                """
+                MATCH (n:Entity)
+                WHERE n.name_embedding IS NOT NULL
+                RETURN count(n) AS total
+                """
+            ).single()
+            return bool(record and record["total"] > 0)
+    except Exception as error:
+        print(f"Không kiểm tra được trạng thái embedding: {error}")
+        return False
+    finally:
+        driver.close()
 # Truy xuất các đường dẫn quan hệ trong Knowledge Graph dựa trên node có độ tương đồng cao nhất.
 # Lọc theo loại thực thể và article_id, đồng thời loại bỏ các đường dẫn trùng lặp dạng tiền tố.
 def find_criterion(results, type_):

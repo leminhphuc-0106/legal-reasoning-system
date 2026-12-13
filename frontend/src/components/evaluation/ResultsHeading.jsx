@@ -9,6 +9,7 @@ export default function ResultsHeading() {
   return <div className="results-heading">
     <div className="title-results-heading">
       <h2>Kết quả đối chiếu hồ sơ</h2>
+      <p className="section-subtitle">Mức độ đáp ứng tiêu chí của từng hồ sơ ứng viên</p>
     </div>
     <button className="button button-secondary export-button" onClick={handleExport}>
       <Icon>⇩</Icon> Xuất báo cáo

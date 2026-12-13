@@ -3,18 +3,19 @@ import sys
 import fasttext
 import joblib
 
-from classifier_utils import (
+from config import (
     FASTTEXT_MODEL_PATH,
     LOGISTIC_MODEL_PATH,
     SVM_MODEL_PATH,
     TEST_PATH,
     TRAIN_PATH,
-    evaluate_predictions,
-    load_fasttext_data,
-    predict_fasttext,
-    print_comparison,
-    train_logistic_regression,
-    train_svm,
+)
+from data_utils import load_fasttext_dataset
+from evaluation import evaluate_predictions, print_model_comparison
+from model_utils import (
+    predict_fasttext_labels,
+    train_logistic_classifier,
+    train_svm_classifier,
 )
 
 # Đảm bảo in tiếng Việt đúng trên Windows.
@@ -23,21 +24,21 @@ if hasattr(sys.stdout, "reconfigure"):
 
 
 # Đọc dữ liệu kiểm thử dùng chung cho cả ba mô hình.
-def load_test_data():
-    X_test, y_test = load_fasttext_data(TEST_PATH)
+def load_test_dataset():
+    X_test, y_test = load_fasttext_dataset(TEST_PATH)
     return X_test, y_test
 
 
 # Đánh giá mô hình FastText đã lưu.
-def evaluate_fasttext(X_test, y_test):
+def evaluate_fasttext_model(X_test, y_test):
     if not FASTTEXT_MODEL_PATH.exists():
         raise FileNotFoundError(
             f"Không tìm thấy mô hình FastText tại {FASTTEXT_MODEL_PATH}. "
-            "Hãy chạy train.py trước."
+            "Hãy chạy train_fasttext.py trước."
         )
 
     model = fasttext.load_model(str(FASTTEXT_MODEL_PATH))
-    y_pred = predict_fasttext(model, X_test)
+    y_pred = predict_fasttext_labels(model, X_test)
     return evaluate_predictions(y_test, y_pred, "FastText")
 
 
@@ -55,18 +56,18 @@ def evaluate_sklearn_model(path, model_name, trainer, X_train, y_train, X_test, 
 
 # Chạy đánh giá cả FastText, SVM và Logistic Regression trên cùng tập test.
 def main():
-    X_train, y_train = load_fasttext_data(TRAIN_PATH)
-    X_test, y_test = load_test_data()
+    X_train, y_train = load_fasttext_dataset(TRAIN_PATH)
+    X_test, y_test = load_test_dataset()
 
     print(f"Số mẫu huấn luyện: {len(X_train)}")
     print(f"Số mẫu kiểm thử   : {len(X_test)}")
 
     results = [
-        evaluate_fasttext(X_test, y_test),
+        evaluate_fasttext_model(X_test, y_test),
         evaluate_sklearn_model(
             SVM_MODEL_PATH,
             "SVM (TF-IDF + LinearSVC)",
-            train_svm,
+            train_svm_classifier,
             X_train,
             y_train,
             X_test,
@@ -75,7 +76,7 @@ def main():
         evaluate_sklearn_model(
             LOGISTIC_MODEL_PATH,
             "Logistic Regression (TF-IDF)",
-            train_logistic_regression,
+            train_logistic_classifier,
             X_train,
             y_train,
             X_test,
@@ -83,7 +84,7 @@ def main():
         ),
     ]
 
-    print_comparison(results)
+    print_model_comparison(results)
 
 
 if __name__ == "__main__":

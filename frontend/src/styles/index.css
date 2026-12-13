@@ -1,0 +1,121 @@
+/* index.css
+   Nền tảng toàn cục: biến thiết kế (token), reset cơ bản và kiểu chữ gốc.
+   Hệ thống tối giản trắng–đen: mặt giấy ấm, mực gần đen, đường kẻ mảnh. */
+
+:root {
+  /* Màu — giao diện giữ gần như trung tính hoàn toàn */
+  --ink: #171715;
+  --ink-2: #3b3b36;
+  --muted: #6e6e66;
+  --faint: #9b9b91;
+  --line: #e6e5de;
+  --line-2: #d2d1c7;
+  --bg: #f3f2ec;
+  --paper: #f7f6f1;
+  --paper-2: #edede6;
+  --surface: #ffffff;
+  --inverse: #171715;
+  --on-inverse: #f6f5ef;
+
+  /* Bo góc — một thang duy nhất cho toàn bộ giao diện */
+  --r-sm: 6px;
+  --r-md: 10px;
+  --r-lg: 14px;
+
+  /* Đổ bóng tinh tế, gần như phẳng */
+  --shadow: 0 1px 2px rgba(23, 23, 21, 0.04), 0 12px 28px -18px rgba(23, 23, 21, 0.18);
+
+  /* Thang khoảng cách */
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 24px;
+  --s-6: 32px;
+  --s-7: 48px;
+  --s-8: 64px;
+
+  /* Kiểu chữ */
+  --font-sans: "Be Vietnam Pro", "Segoe UI", system-ui, sans-serif;
+  --font-display: "Lora", Georgia, "Times New Roman", serif;
+
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--ink);
+  background: var(--bg);
+  color-scheme: light;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100%;
+}
+
+body {
+  background: var(--bg);
+}
+
+/* Vùng gốc React chiếm toàn bộ khung nhìn */
+#root {
+  width: 100%;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  color: var(--ink);
+  font-weight: 500;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  letter-spacing: -0.01em;
+}
+
+p {
+  margin: 0;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+::selection {
+  background: var(--ink);
+  color: var(--on-inverse);
+}
+
+code {
+  font-family: ui-monospace, "SFMono-Regular", Consolas, monospace;
+  font-size: 0.92em;
+  padding: 2px 6px;
+  border-radius: var(--r-sm);
+  background: var(--paper-2);
+}
