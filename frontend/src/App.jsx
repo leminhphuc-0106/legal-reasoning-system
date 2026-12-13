@@ -5,12 +5,8 @@ import MainLayout from "./layouts/MainLayout.jsx";
 import DataUpload from "./components/upload/DataUpload.jsx";
 import ResultsHeading from "./components/evaluation/ResultsHeading.jsx";
 import EvaluationPanel from "./components/evaluation/EvaluationPanel.jsx";
-import { askAssistant } from "./services/chatService.js";
 import { evaluateCandidates, generateReport } from "./services/evalService.js";
 import "./styles/App.css";
-
-// Tin nhắn chào mừng mặc định của trợ lý khi mở ứng dụng.
-const welcomeMessage = `Xin chào! Tôi có thể hỗ trợ được gì cho bạn ?`;
 
 export default function App() {
   // Các ref trỏ tới input file ẩn dùng để mở hộp chọn tệp và thư mục.
@@ -20,14 +16,11 @@ export default function App() {
 
   // Trạng thái danh sách hồ sơ ứng viên nhận từ kết quả xét.
   const [candidates, setCandidates] = useState([]);
+  const [reports, setReports] = useState([]);
 
   // Hồ sơ đang được chọn và bộ lọc trạng thái tiêu chí (all/pass/fail/pending).
   const [selectedId, setSelectedId] = useState("HS01");
   const [filter, setFilter] = useState("all");
-
-  // Nội dung câu hỏi đang nhập và lịch sử hội thoại với trợ lý.
-  const [query, setQuery] = useState("");
-  const [messages, setMessages] = useState([{ role: "assistant", content: welcomeMessage }]);
 
   // Danh sách tài liệu pháp luật, hồ sơ chờ xét và thông báo trạng thái gần nhất.
   const [lawFiles, setLawFiles] = useState([]);
@@ -77,6 +70,9 @@ export default function App() {
         throw new Error("Vui lòng thêm hồ sơ ứng viên.");
       }
 
+      setCandidates([]);
+      setReports([]);
+
       // Đóng gói file tiêu chí và toàn bộ hồ sơ ứng viên vào FormData.
       const formData = new FormData();
       formData.append("criteria_file", lawFiles[0]);
@@ -93,11 +89,7 @@ export default function App() {
 
       // Gọi API sinh báo cáo tổng hợp bằng Qwen.
       const reportResult = await generateReport(result.candidates);
-      const combinedReport = (reportResult.results || []).join("\n\n");
-      setMessages(previous => [
-        ...previous,
-        { role: "assistant", content: combinedReport }
-      ]);
+      setReports(reportResult.results || []);
       setNotice("Đã hoàn tất xét hồ sơ và sinh báo cáo!");
     } catch (error) {
       console.error("Lỗi xét hồ sơ:", error);
@@ -107,48 +99,14 @@ export default function App() {
     }
   }
 
-  // Xử lí gửi câu hỏi của người dùng tới trợ lý.
-  async function sendMessage(event) {
-    event.preventDefault();
-    const content = query.trim();
-    if (!content) return;
-
-    // Lưu lịch sử trước khi thêm câu hỏi mới để gửi kèm ngữ cảnh cho trợ lý.
-    const history = messages.map(({ role, content }) => ({ role, content }));
-
-    // Chỉ gửi thông tin tóm tắt của hồ sơ để giữ payload chat gọn nhẹ.
-    const candidateContext = candidates.map(({ id, name, coverage }) => ({ id, name, coverage }));
-
-    setMessages(previous => [...previous, { role: "user", content }]);
-    setQuery("");
-    setNotice("Trợ lý đang soạn câu trả lời...");
-
-    try {
-      const answer = await askAssistant(content, { history, candidates: candidateContext });
-      setMessages(previous => [...previous, { role: "assistant", content: answer }]);
-      setNotice("");
-    } catch (error) {
-      setMessages(previous => [...previous, {
-        role: "assistant",
-        content: error.message || "Không thể kết nối backend lúc này.",
-      }]);
-      setNotice("");
-    }
-  }
-
-  // Xử lí khôi phục hội thoại và trạng thái ban đầu.
+  // Xử lí đặt lại lựa chọn đang xem trên kết quả đánh giá.
   function resetApp() {
     setSelectedId("HS01");
     setFilter("all");
-    setNotice("Đã khôi phục dữ liệu minh họa ban đầu.");
-    setMessages([{ role: "assistant", content: welcomeMessage }]);
-    setQuery("");
+    setNotice("Đã đặt lại bộ lọc kết quả.");
   }
 
-  return <MainLayout
-    onReset={resetApp}
-    chatProps={{ messages, notice, query, setQuery, onSend: sendMessage }}
-  >
+  return <MainLayout onReset={resetApp}>
     <ResultsHeading />
 
     <DataUpload
@@ -165,8 +123,18 @@ export default function App() {
       onClearCandidateFiles={() => setCandidateFiles([])}
     />
 
+    {notice && <div
+      className={`evaluation-notice${notice.startsWith("Lỗi:") ? " error" : ""}`}
+      role={notice.startsWith("Lỗi:") ? "alert" : "status"}
+      aria-live={notice.startsWith("Lỗi:") ? "assertive" : "polite"}
+    >
+      {notice}
+    </div>}
+
     <EvaluationPanel
       candidates={candidates}
+      reports={reports}
+      isLoading={isLoading}
       selectedId={selectedId}
       onSelectCandidate={setSelectedId}
       filter={filter}

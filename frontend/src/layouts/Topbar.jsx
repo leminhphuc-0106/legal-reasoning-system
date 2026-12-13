@@ -17,14 +17,18 @@ export default function Topbar({ onReset }) {
       </span>
       <div className="brand-text">
         <h1>Xét Khen Thưởng</h1>
-        <p>Hệ thống hỗ trợ ra quyết định khen thưởng hành chính</p>
+        <p>Intelligent Decision Support · Đối chiếu hồ sơ với Knowledge Graph pháp lý</p>
       </div>
-      <span className="version">v1.0</span>
+      <span className="version">AI · v1.0</span>
     </div>
 
     {/* Trạng thái hệ thống và nút khôi phục dữ liệu ban đầu */}
     <div className="top-actions">
-      <span className="system-status"><span className="status-dot" />Sẵn sàng</span>
+      <span className="model-chip">
+        <span className="model-chip-dot" />
+        ViT5 · GLiNER · Qwen
+      </span>
+      <span className="system-status"><span className="status-dot" />Mô hình sẵn sàng</span>
       <button className="button button-secondary" onClick={onReset}>Đặt lại</button>
     </div>
   </header>;

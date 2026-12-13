@@ -1,15 +1,67 @@
 import json
+import threading
+from pathlib import Path
+
 import torch
+from peft import PeftModel
+from transformers import AutoModelForCausalLM, AutoTokenizer
+
+
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
+MODELS_DIR = PROJECT_ROOT / "models"
+MODEL_DIR = MODELS_DIR / "Model-Qwen-Viet"
+BASE_MODEL_DIR = MODELS_DIR / "Qwen3-0.6B"
+
+_model_bundle = None
+_model_lock = threading.Lock()
+
+
+def load_report_model():
+    global _model_bundle
+
+    if _model_bundle is not None:
+        return _model_bundle
+
+    with _model_lock:
+        if _model_bundle is not None:
+            return _model_bundle
+
+        tokenizer = AutoTokenizer.from_pretrained(
+            str(MODEL_DIR),
+            trust_remote_code=True,
+        )
+
+        adapter_config = MODEL_DIR / "adapter_config.json"
+        if adapter_config.exists():
+            base_path = str(BASE_MODEL_DIR) if BASE_MODEL_DIR.exists() else "Qwen/Qwen3-0.6B"
+            base_model = AutoModelForCausalLM.from_pretrained(
+                base_path,
+                dtype="auto",
+                device_map="auto",
+                trust_remote_code=True,
+            )
+            model = PeftModel.from_pretrained(base_model, str(MODEL_DIR))
+        else:
+            model = AutoModelForCausalLM.from_pretrained(
+                str(MODEL_DIR),
+                dtype="auto",
+                device_map="auto",
+                trust_remote_code=True,
+            )
+
+        model.eval()
+        _model_bundle = (model, tokenizer)
+
+    return _model_bundle
+
+
 # =====================================================
 # 1. CẤU HÌNH MODEL
 # =====================================================
 def load_llm_model(MODEL_NAME=None):
-    # Dùng chung model đã nạp trong chat_service để tránh nạp trùng vào bộ nhớ.
-    from app.services.chat_service import load_chat_model
-
     device = "cuda" if torch.cuda.is_available() else "cpu"
     print(f"Device: {device}")
-    model, tokenizer = load_chat_model()
+    model, tokenizer = load_report_model()
     return model, tokenizer, device
 
 
