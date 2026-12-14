@@ -1,0 +1,74 @@
+[{"input":"Cá nhân được xét tặng danh hiệu “Lao động tiên tiến” khi hoàn thành tốt nhiệm vụ được giao.",
+"output":"Cá nhân được xét tặng danh hiệu “Lao động tiên tiến” khi hoàn thành tốt nhiệm vụ được giao."},
+
+{"input":"Tập thể được xét tặng danh hiệu “Tập thể lao động tiên tiến” khi hoàn thành tốt nhiệm vụ và kế hoạch công tác được giao.",
+"output":"Tập thể được xét tặng danh hiệu “Tập thể lao động tiên tiến” khi hoàn thành tốt nhiệm vụ và kế hoạch công tác được giao."},
+
+{"input":"Cá nhân được xét tặng danh hiệu “Chiến sĩ thi đua cơ sở” khi đạt tiêu chuẩn danh hiệu “Lao động tiên tiến” và có sáng kiến được cơ sở công nhận.",
+"output":"Cá nhân được xét tặng danh hiệu “Chiến sĩ thi đua cơ sở” khi đạt tiêu chuẩn danh hiệu “Lao động tiên tiến”.\nCá nhân được xét tặng danh hiệu “Chiến sĩ thi đua cơ sở” khi có sáng kiến được cơ sở công nhận."},
+
+{"input":"Tập thể được tặng danh hiệu “Tập thể lao động xuất sắc” khi có 100% cá nhân hoàn thành nhiệm vụ được giao.",
+"output":"Tập thể được tặng danh hiệu “Tập thể lao động xuất sắc” khi có 100% cá nhân hoàn thành nhiệm vụ được giao."},
+
+{"input":"Tập thể được xét tặng Cờ thi đua khi dẫn đầu phong trào thi đua của cụm, khối và hoàn thành xuất sắc nhiệm vụ được giao.",
+
+"output":"Tập thể được xét tặng Cờ thi đua khi dẫn đầu phong trào thi đua của cụm, khối.\nTập thể được xét tặng Cờ thi đua khi hoàn thành xuất sắc nhiệm vụ được giao."}
+,
+{"input":"Hộ gia đình được công nhận danh hiệu “Gia đình văn hóa” khi các thành viên trong gia đình đoàn kết, yêu thương và giúp đỡ nhau.",
+"output":"Hộ gia đình được công nhận danh hiệu “Gia đình văn hóa” khi các thành viên trong gia đình đoàn kết, yêu thương và giúp đỡ nhau."}
+
+
+,{"input":"Cá nhân được xét tặng Bằng khen khi có thành tích xuất sắc trong thực hiện nhiệm vụ công tác.",
+"output":"Cá nhân được xét tặng Bằng khen khi có thành tích xuất sắc trong thực hiện nhiệm vụ công tác."}
+,{"input":"Tập thể được xem xét khen thưởng khi chấp hành tốt chủ trương của Đảng, chính sách và pháp luật của Nhà nước.",
+"output":"Tập thể được xem xét khen thưởng khi chấp hành tốt chủ trương của Đảng, chính sách và pháp luật của Nhà nước."}
+,{"input":"Cá nhân được xét tặng danh hiệu “Chiến sĩ thi đua cơ sở” khi có đề tài nghiên cứu khoa học đã được nghiệm thu và áp dụng hiệu quả.",
+"output":"Cá nhân được xét tặng danh hiệu “Chiến sĩ thi đua cơ sở” khi có đề tài nghiên cứu khoa học đã được nghiệm thu và áp dụng hiệu quả."}
+,{"input":"Tập thể được xét tặng danh hiệu “Tập thể lao động tiên tiến” khi nội bộ đoàn kết và thực hiện tốt quy chế dân chủ ở cơ sở.",
+"output":"Tập thể được xét tặng danh hiệu “Tập thể lao động tiên tiến” khi nội bộ đoàn kết và thực hiện tốt quy chế dân chủ ở cơ sở."}
+,{"input":"Cá nhân được xét tặng danh hiệu “Lao động tiên tiến” khi tích cực tham gia phong trào thi đua.",
+"output":"Cá nhân được xét tặng danh hiệu “Lao động tiên tiến” khi tích cực tham gia phong trào thi đua."}
+,{"input":"Tập thể được xét tặng Cờ thi đua của Chính phủ khi hoàn thành vượt mức các chỉ tiêu thi đua và nhiệm vụ được giao trong năm.",
+"output":"Tập thể được xét tặng Cờ thi đua của Chính phủ khi hoàn thành vượt mức các chỉ tiêu thi đua và nhiệm vụ được giao trong năm."}
+,{"input":"Cá nhân được đề nghị tặng Bằng khen khi có thành tích đột xuất đặc biệt xuất sắc.",
+"output":"Cá nhân được đề nghị tặng Bằng khen khi có thành tích đột xuất đặc biệt xuất sắc."}
+
+,{"input":"Tập thể được xét tặng danh hiệu “Tập thể lao động xuất sắc” khi có ít nhất 70% cá nhân đạt danh hiệu “Lao động tiên tiến”.",
+"output":"Tập thể được xét tặng danh hiệu “Tập thể lao động xuất sắc” khi có ít nhất 70% cá nhân đạt danh hiệu “Lao động tiên tiến”."}
+,{"input":"Cá nhân được xét tặng danh hiệu “Chiến sĩ thi đua cấp tỉnh” khi có sáng kiến được áp dụng hiệu quả và có khả năng nhân rộng trong phạm vi tỉnh.",
+"output":"Cá nhân được xét tặng danh hiệu “Chiến sĩ thi đua cấp tỉnh” khi có sáng kiến được áp dụng hiệu quả và có khả năng nhân rộng trong phạm vi tỉnh."}
+
+
+,{"input":"Tập thể được xem xét khen thưởng khi có mô hình mới hoặc cách làm sáng tạo mang lại hiệu quả thiết thực.",
+"output":"Tập thể được xem xét khen thưởng khi có mô hình mới hoặc cách làm sáng tạo mang lại hiệu quả thiết thực."},
+
+
+{"input":"Hộ gia đình được xem xét công nhận danh hiệu “Gia đình văn hóa” khi thực hiện nếp sống văn minh trong việc cưới, việc tang và lễ hội.",
+"output":"Hộ gia đình được xem xét công nhận danh hiệu “Gia đình văn hóa” khi thực hiện nếp sống văn minh trong việc cưới, việc tang và lễ hội."}
+,{"input":"Cá nhân được xét khen thưởng khi có phẩm chất đạo đức tốt và chấp hành nghiêm chủ trương, chính sách, pháp luật.",
+"output":"Cá nhân được xét khen thưởng khi có phẩm chất đạo đức tốt.\nCá nhân được xét khen thưởng khi chấp hành nghiêm chủ trương, chính sách, pháp luật."}
+,{"input":"Tập thể được xét tặng danh hiệu “Tập thể lao động tiên tiến” khi có phong trào thi đua thường xuyên, thiết thực và hiệu quả.",
+"output":"Tập thể được xét tặng danh hiệu “Tập thể lao động tiên tiến” khi có phong trào thi đua thường xuyên, thiết thực và hiệu quả."}
+,{"input":"Cá nhân được xét tặng danh hiệu “Lao động tiên tiến” khi tích cực học tập nâng cao trình độ chuyên môn, nghiệp vụ.",
+"output":"Cá nhân được xét tặng danh hiệu “Lao động tiên tiến” khi tích cực học tập nâng cao trình độ chuyên môn, nghiệp vụ."}
+,{"input":"Tập thể được xét tặng Bằng khen khi có thành tích xuất sắc trong phong trào thi đua do cơ quan có thẩm quyền phát động.",
+"output":"Tập thể được xét tặng Bằng khen khi có thành tích xuất sắc trong phong trào thi đua do cơ quan có thẩm quyền phát động."}
+,{"input":"Đơn vị hành chính cấp xã được xem xét khen thưởng khi thực hiện tốt nhiệm vụ phát triển kinh tế, văn hóa và xã hội.",
+"output":"Đơn vị hành chính cấp xã được xem xét khen thưởng khi thực hiện tốt nhiệm vụ phát triển kinh tế, văn hóa và xã hội."}
+,{"input":"Tập thể được xét tặng Cờ thi đua cấp tỉnh khi là đơn vị dẫn đầu phong trào thi đua của cụm, khối.",
+"output":"Tập thể được xét tặng Cờ thi đua cấp tỉnh khi là đơn vị dẫn đầu phong trào thi đua của cụm, khối."}
+,{"input":"Cá nhân được xét tặng danh hiệu “Chiến sĩ thi đua cơ sở” khi có giải pháp công tác mang lại hiệu quả thiết thực.",
+"output":"Cá nhân được xét tặng danh hiệu “Chiến sĩ thi đua cơ sở” khi có giải pháp công tác mang lại hiệu quả thiết thực."}
+,{"input":"Tập thể được đề nghị khen thưởng khi thực hiện tốt chính sách an sinh xã hội tại địa phương.",
+"output":"Tập thể được đề nghị khen thưởng khi thực hiện tốt chính sách an sinh xã hội tại địa phương."}
+,{"input":"Cá nhân hoặc tập thể được xem xét tặng Bằng khen khi có đóng góp tích cực cho sự phát triển kinh tế - xã hội của địa phương.",
+"output":"Cá nhân hoặc tập thể được xem xét tặng Bằng khen khi có đóng góp tích cực cho sự phát triển kinh tế - xã hội của địa phương."}
+,{"input":"Tập thể được xét tặng danh hiệu “Tập thể lao động xuất sắc” khi hoàn thành xuất sắc nhiệm vụ và kế hoạch công tác được giao.",
+"output":"Tập thể được xét tặng danh hiệu “Tập thể lao động xuất sắc” khi hoàn thành xuất sắc nhiệm vụ và kế hoạch công tác được giao."}
+,{"input":"Cá nhân được xem xét khen thưởng khi có thành tích tiêu biểu trong lao động, học tập và công tác.",
+"output":"Cá nhân được xem xét khen thưởng khi có thành tích tiêu biểu trong lao động, học tập và công tác."}
+,{"input":"Hộ gia đình được xem xét công nhận danh hiệu “Gia đình văn hóa” khi giữ gìn vệ sinh môi trường và cảnh quan nơi cư trú.",
+"output":"Hộ gia đình được xem xét công nhận danh hiệu “Gia đình văn hóa” khi giữ gìn vệ sinh môi trường và cảnh quan nơi cư trú."}
+,{"input":"Cá nhân được đề nghị tặng thưởng khi có sáng kiến được áp dụng hiệu quả trong phạm vi cơ sở.",
+"output":"Cá nhân được đề nghị tặng thưởng khi có sáng kiến được áp dụng hiệu quả trong phạm vi cơ sở."}
+]

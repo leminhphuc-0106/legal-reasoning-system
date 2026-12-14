@@ -1,0 +1,417 @@
+
+[
+  {
+    "instruction": {
+      "name": "Nguyễn Văn A",
+      "loai_xet": "Bằng khen của Chủ tịch UBND thành phố",
+      "mapped_results": {
+        "DANH_HIEU_THI_DUA": [
+          {"input": "Đạt danh hiệu Lao động tiên tiến trong 2 năm liên tục", "matches": []},
+          {"input": "Đạt danh hiệu Chiến sĩ thi đua cơ sở năm 2023", "matches": []}
+        ],
+        "KET_QUA_DANH_GIA": [
+          {"input": "Hoàn thành xuất sắc nhiệm vụ năm 2022 và 2023", "matches": []}
+        ],
+        "SANG_KIEN_NCKH": [
+          {"input": "Có 2 sáng kiến được công nhận cấp cơ sở", "matches": []}
+        ]
+      },
+      "criteria": [
+        {
+          "article_id": 9,
+          "section_id": 1,
+          "point_label": "a",
+          "path": [
+            {"head": "Cá nhân", "relation": "đạt danh hiệu", "tail": "Chiến sĩ thi đua cơ sở"},
+            {"head": "Cá nhân", "relation": "trong", "tail": "02 năm liên tục"}
+          ]
+        },
+        {
+          "article_id": 9,
+          "section_id": 2,
+          "point_label": "b",
+          "path": [
+            {"head": "Cá nhân", "relation": "được đánh giá", "tail": "Hoàn thành xuất sắc nhiệm vụ"},
+            {"head": "Cá nhân", "relation": "có", "tail": "sáng kiến được công nhận"}
+          ]
+        }
+      ]
+    },
+    "response": "Qua đối chiếu thông tin thành tích với các tiêu chí xét tặng Bằng khen của Chủ tịch UBND thành phố, cá nhân có một số kết quả nổi bật như đạt danh hiệu Lao động tiên tiến trong 02 năm liên tục, được đánh giá hoàn thành xuất sắc nhiệm vụ trong năm 2022 và 2023, đồng thời có 02 sáng kiến được công nhận cấp cơ sở. Tuy nhiên, dữ liệu chưa thể hiện cá nhân đạt danh hiệu Chiến sĩ thi đua cơ sở trong 02 năm liên tục theo yêu cầu của tiêu chí thứ nhất. Mặc dù có thông tin đạt danh hiệu này trong năm 2023, vẫn cần bổ sung minh chứng về năm còn lại. Đối với tiêu chí thứ hai, hồ sơ có thông tin về kết quả đánh giá và sáng kiến, nhưng cần kiểm tra thêm quyết định công nhận sáng kiến để xác định mức độ đáp ứng đầy đủ. Do đó, chưa đủ cơ sở kết luận hồ sơ đáp ứng toàn bộ các điều kiện xét khen thưởng."
+  },
+  {
+    "instruction": {
+      "name": "Trần Thị B",
+      "loai_xet": "Bằng khen của Chủ tịch UBND thành phố",
+      "mapped_results": {
+        "DANH_HIEU_THI_DUA": [
+          {"input": "Đạt danh hiệu Chiến sĩ thi đua cơ sở năm 2022 và 2023", "matches": []}
+        ],
+        "KET_QUA_DANH_GIA": [
+          {"input": "Hoàn thành xuất sắc nhiệm vụ năm 2022 và 2023", "matches": []}
+        ],
+        "SANG_KIEN_NCKH": [
+          {"input": "Có 3 sáng kiến được công nhận và áp dụng hiệu quả trong công tác", "matches": []}
+        ],
+        "HINH_THUC_KHEN_THUONG": [
+          {"input": "Được tặng Giấy khen của Giám đốc Sở năm 2023", "matches": []}
+        ]
+      },
+      "criteria": [
+        {
+          "article_id": 9,
+          "section_id": 1,
+          "point_label": "a",
+          "path": [
+            {"head": "Cá nhân", "relation": "đạt danh hiệu", "tail": "Chiến sĩ thi đua cơ sở"},
+            {"head": "Cá nhân", "relation": "trong", "tail": "02 năm liên tục"}
+          ]
+        },
+        {
+          "article_id": 9,
+          "section_id": 2,
+          "point_label": "b",
+          "path": [
+            {"head": "Cá nhân", "relation": "được đánh giá", "tail": "Hoàn thành xuất sắc nhiệm vụ"},
+            {"head": "Cá nhân", "relation": "có", "tail": "sáng kiến được công nhận"}
+          ]
+        }
+      ]
+    },
+    "response": "Hồ sơ của cá nhân Trần Thị B thể hiện nhiều thành tích phù hợp với các điều kiện xét tặng. Cụ thể, cá nhân đạt danh hiệu Chiến sĩ thi đua cơ sở trong 02 năm liên tục, được đánh giá hoàn thành xuất sắc nhiệm vụ trong cả hai năm và có 03 sáng kiến được công nhận, áp dụng trong công tác. Những thông tin này có sự tương đồng với các yêu cầu được quy định tại các tiêu chí trong dữ liệu pháp lý. Ngoài ra, cá nhân còn được tặng Giấy khen của Giám đốc Sở năm 2023. Tuy nhiên, cần kiểm tra các quyết định công nhận danh hiệu, kết quả đánh giá và sáng kiến để xác nhận tính hợp lệ của minh chứng. Trên cơ sở dữ liệu hiện có, hồ sơ thể hiện mức độ phù hợp cao với các tiêu chí được cung cấp."
+  },
+  {
+    "instruction": {
+      "name": "Lê Văn C",
+      "loai_xet": "Bằng khen của Chủ tịch UBND thành phố",
+      "mapped_results": {
+        "DANH_HIEU_THI_DUA": [
+          {"input": "Đạt danh hiệu Lao động tiên tiến năm 2022 và 2023", "matches": []}
+        ],
+        "KET_QUA_DANH_GIA": [
+          {"input": "Hoàn thành tốt nhiệm vụ năm 2022", "matches": []},
+          {"input": "Hoàn thành xuất sắc nhiệm vụ năm 2023", "matches": []}
+        ],
+        "SANG_KIEN_NCKH": [
+          {"input": "Tham gia thực hiện một đề tài nghiên cứu khoa học cấp cơ sở", "matches": []}
+        ]
+      },
+      "criteria": [
+        {
+          "article_id": 9,
+          "section_id": 1,
+          "point_label": "a",
+          "path": [
+            {"head": "Cá nhân", "relation": "đạt danh hiệu", "tail": "Chiến sĩ thi đua cơ sở"},
+            {"head": "Cá nhân", "relation": "trong", "tail": "02 năm liên tục"}
+          ]
+        },
+        {
+          "article_id": 9,
+          "section_id": 2,
+          "point_label": "b",
+          "path": [
+            {"head": "Cá nhân", "relation": "được đánh giá", "tail": "Hoàn thành xuất sắc nhiệm vụ"},
+            {"head": "Cá nhân", "relation": "có", "tail": "sáng kiến được công nhận"}
+          ]
+        }
+      ]
+    },
+    "response": "Qua phân tích thành tích của cá nhân Lê Văn C, hồ sơ hiện chưa thể hiện đầy đủ các điều kiện theo tiêu chí xét khen thưởng. Cá nhân đạt danh hiệu Lao động tiên tiến trong hai năm 2022 và 2023, tuy nhiên danh hiệu này chưa tương đương với danh hiệu Chiến sĩ thi đua cơ sở được yêu cầu tại tiêu chí thứ nhất. Về kết quả thực hiện nhiệm vụ, cá nhân chỉ được đánh giá hoàn thành xuất sắc nhiệm vụ trong năm 2023, trong khi năm 2022 chỉ đạt mức hoàn thành tốt nhiệm vụ. Bên cạnh đó, thông tin tham gia thực hiện một đề tài nghiên cứu khoa học cấp cơ sở chưa đủ để xác định cá nhân có sáng kiến được công nhận theo yêu cầu của tiêu chí. Vì vậy, hồ sơ chưa đáp ứng đầy đủ các điều kiện được cung cấp."
+  },
+  {
+    "instruction": {
+      "name": "Phạm Thị D",
+      "loai_xet": "Bằng khen của Chủ tịch UBND thành phố",
+      "mapped_results": {
+        "DANH_HIEU_THI_DUA": [
+          {"input": "Đạt danh hiệu Chiến sĩ thi đua cơ sở năm 2022", "matches": []},
+          {"input": "Đạt danh hiệu Chiến sĩ thi đua cơ sở năm 2023", "matches": []}
+        ],
+        "KET_QUA_DANH_GIA": [
+          {"input": "Hoàn thành xuất sắc nhiệm vụ năm 2022 và 2023", "matches": []}
+        ],
+        "SANG_KIEN_NCKH": [
+          {"input": "Có 1 sáng kiến được công nhận cấp cơ sở", "matches": []},
+          {"input": "Có 1 giải pháp cải tiến quy trình làm việc được áp dụng tại đơn vị", "matches": []}
+        ],
+        "HINH_THUC_KHEN_THUONG": [
+          {"input": "Được tặng Bằng khen của Chủ tịch UBND thành phố năm 2021", "matches": []}
+        ]
+      },
+      "criteria": [
+        {
+          "article_id": 9,
+          "section_id": 1,
+          "point_label": "a",
+          "path": [
+            {"head": "Cá nhân", "relation": "đạt danh hiệu", "tail": "Chiến sĩ thi đua cơ sở"},
+            {"head": "Cá nhân", "relation": "trong", "tail": "02 năm liên tục"}
+          ]
+        },
+        {
+          "article_id": 9,
+          "section_id": 2,
+          "point_label": "b",
+          "path": [
+            {"head": "Cá nhân", "relation": "được đánh giá", "tail": "Hoàn thành xuất sắc nhiệm vụ"},
+            {"head": "Cá nhân", "relation": "có", "tail": "sáng kiến được công nhận"}
+          ]
+        }
+      ]
+    },
+    "response": "Cá nhân Phạm Thị D có thành tích tương đối nổi bật trong thời gian xét khen thưởng. Hồ sơ ghi nhận cá nhân đạt danh hiệu Chiến sĩ thi đua cơ sở trong hai năm liên tục 2022 và 2023, đồng thời được đánh giá hoàn thành xuất sắc nhiệm vụ trong cả hai năm. Ngoài ra, cá nhân có một sáng kiến được công nhận cấp cơ sở và một giải pháp cải tiến quy trình làm việc được áp dụng tại đơn vị. Các thành tích này phù hợp với nội dung của những tiêu chí pháp lý được cung cấp. Cá nhân cũng từng được tặng Bằng khen của Chủ tịch UBND thành phố năm 2021, tuy nhiên cần xem xét quy định về thời gian và điều kiện khen thưởng để xác định giá trị của thành tích này trong lần xét hiện tại. Nhìn chung, hồ sơ có cơ sở thể hiện sự đáp ứng các tiêu chí, nhưng vẫn cần xác minh đầy đủ các tài liệu chứng minh."
+  },
+  {
+    "instruction": {
+      "name": "Hoàng Văn E",
+      "loai_xet": "Bằng khen của Chủ tịch UBND thành phố",
+      "mapped_results": {
+        "DANH_HIEU_THI_DUA": [
+          {"input": "Đạt danh hiệu Lao động tiên tiến năm 2023", "matches": []}
+        ],
+        "KET_QUA_DANH_GIA": [
+          {"input": "Hoàn thành xuất sắc nhiệm vụ năm 2023", "matches": []}
+        ],
+        "SANG_KIEN_NCKH": [
+          {"input": "Có 2 sáng kiến đang trong quá trình xem xét công nhận", "matches": []}
+        ]
+      },
+      "criteria": [
+        {
+          "article_id": 9,
+          "section_id": 1,
+          "point_label": "a",
+          "path": [
+            {"head": "Cá nhân", "relation": "đạt danh hiệu", "tail": "Chiến sĩ thi đua cơ sở"},
+            {"head": "Cá nhân", "relation": "trong", "tail": "02 năm liên tục"}
+          ]
+        },
+        {
+          "article_id": 9,
+          "section_id": 2,
+          "point_label": "b",
+          "path": [
+            {"head": "Cá nhân", "relation": "được đánh giá", "tail": "Hoàn thành xuất sắc nhiệm vụ"},
+            {"head": "Cá nhân", "relation": "có", "tail": "sáng kiến được công nhận"}
+          ]
+        }
+      ]
+    },
+    "response": "Đối chiếu thành tích của cá nhân Hoàng Văn E với các tiêu chí xét khen thưởng cho thấy hồ sơ còn thiếu nhiều căn cứ quan trọng. Cá nhân mới có thông tin đạt danh hiệu Lao động tiên tiến trong năm 2023, chưa có minh chứng về danh hiệu Chiến sĩ thi đua cơ sở trong hai năm liên tục. Mặc dù kết quả đánh giá năm 2023 là hoàn thành xuất sắc nhiệm vụ, dữ liệu chưa thể hiện kết quả của năm còn lại. Đối với sáng kiến, hồ sơ ghi nhận hai sáng kiến đang trong quá trình xem xét công nhận, do đó chưa thể xác định đây là những sáng kiến đã được công nhận hợp lệ. Cá nhân cần bổ sung quyết định công nhận danh hiệu, kết quả đánh giá các năm liên quan và văn bản công nhận sáng kiến. Với thông tin hiện tại, chưa đủ cơ sở xác định hồ sơ đáp ứng các tiêu chí xét khen thưởng."
+  },
+  {
+    "instruction": {
+      "name": "Võ Thị F",
+      "loai_xet": "Bằng khen của Chủ tịch UBND thành phố",
+      "mapped_results": {
+        "DANH_HIEU_THI_DUA": [
+          {"input": "Đạt danh hiệu Chiến sĩ thi đua cơ sở năm 2021, 2022 và 2023", "matches": []}
+        ],
+        "KET_QUA_DANH_GIA": [
+          {"input": "Hoàn thành xuất sắc nhiệm vụ trong 3 năm liên tục", "matches": []}
+        ],
+        "SANG_KIEN_NCKH": [
+          {"input": "Có 2 sáng kiến được công nhận cấp cơ sở và áp dụng hiệu quả", "matches": []},
+          {"input": "Tham gia hướng dẫn 2 đề tài nghiên cứu khoa học của sinh viên", "matches": []}
+        ],
+        "HINH_THUC_KHEN_THUONG": [
+          {"input": "Được tặng Giấy khen của thủ trưởng đơn vị năm 2022", "matches": []}
+        ]
+      },
+      "criteria": [
+        {
+          "article_id": 9,
+          "section_id": 1,
+          "point_label": "a",
+          "path": [
+            {"head": "Cá nhân", "relation": "đạt danh hiệu", "tail": "Chiến sĩ thi đua cơ sở"},
+            {"head": "Cá nhân", "relation": "trong", "tail": "02 năm liên tục"}
+          ]
+        },
+        {
+          "article_id": 9,
+          "section_id": 2,
+          "point_label": "b",
+          "path": [
+            {"head": "Cá nhân", "relation": "được đánh giá", "tail": "Hoàn thành xuất sắc nhiệm vụ"},
+            {"head": "Cá nhân", "relation": "có", "tail": "sáng kiến được công nhận"}
+          ]
+        }
+      ]
+    },
+    "response": "Hồ sơ của cá nhân Võ Thị F thể hiện mức độ phù hợp cao với các tiêu chí xét khen thưởng được cung cấp. Cụ thể, cá nhân đạt danh hiệu Chiến sĩ thi đua cơ sở trong ba năm liên tục từ 2021 đến 2023, đáp ứng yêu cầu về danh hiệu thi đua trong hai năm liên tục. Đồng thời, cá nhân được đánh giá hoàn thành xuất sắc nhiệm vụ trong cả ba năm và có hai sáng kiến được công nhận cấp cơ sở, áp dụng hiệu quả trong thực tiễn. Đây là những thành tích có liên quan trực tiếp đến các điều kiện được quy định trong tiêu chí. Ngoài ra, cá nhân còn được tặng Giấy khen của thủ trưởng đơn vị năm 2022. Cần tiếp tục đối chiếu các quyết định công nhận và tài liệu chứng minh để xác nhận tính hợp lệ của thành tích. Trên cơ sở dữ liệu hiện có, hồ sơ thể hiện sự phù hợp với các tiêu chí được cung cấp."
+  },
+  {
+    "instruction": {
+      "name": "Đặng Văn G",
+      "loai_xet": "Bằng khen của Chủ tịch UBND thành phố",
+      "mapped_results": {
+        "DANH_HIEU_THI_DUA": [
+          {"input": "Đạt danh hiệu Chiến sĩ thi đua cơ sở năm 2022", "matches": []},
+          {"input": "Đạt danh hiệu Lao động tiên tiến năm 2023", "matches": []}
+        ],
+        "KET_QUA_DANH_GIA": [
+          {"input": "Hoàn thành xuất sắc nhiệm vụ năm 2022", "matches": []},
+          {"input": "Hoàn thành xuất sắc nhiệm vụ năm 2023", "matches": []}
+        ],
+        "SANG_KIEN_NCKH": [
+          {"input": "Có 1 sáng kiến được công nhận cấp cơ sở năm 2022", "matches": []}
+        ],
+        "HINH_THUC_KHEN_THUONG": [
+          {"input": "Được tặng Giấy khen năm 2023", "matches": []}
+        ]
+      },
+      "criteria": [
+        {
+          "article_id": 9,
+          "section_id": 1,
+          "point_label": "a",
+          "path": [
+            {"head": "Cá nhân", "relation": "đạt danh hiệu", "tail": "Chiến sĩ thi đua cơ sở"},
+            {"head": "Cá nhân", "relation": "trong", "tail": "02 năm liên tục"}
+          ]
+        },
+        {
+          "article_id": 9,
+          "section_id": 2,
+          "point_label": "b",
+          "path": [
+            {"head": "Cá nhân", "relation": "được đánh giá", "tail": "Hoàn thành xuất sắc nhiệm vụ"},
+            {"head": "Cá nhân", "relation": "có", "tail": "sáng kiến được công nhận"}
+          ]
+        }
+      ]
+    },
+    "response": "Cá nhân Đặng Văn G có kết quả thực hiện nhiệm vụ tích cực khi được đánh giá hoàn thành xuất sắc nhiệm vụ trong hai năm liên tục 2022 và 2023. Hồ sơ cũng ghi nhận một sáng kiến được công nhận cấp cơ sở trong năm 2022. Tuy nhiên, xét về danh hiệu thi đua, cá nhân chỉ đạt danh hiệu Chiến sĩ thi đua cơ sở năm 2022 và Lao động tiên tiến năm 2023, chưa đáp ứng yêu cầu đạt danh hiệu Chiến sĩ thi đua cơ sở trong hai năm liên tục. Đối với tiêu chí liên quan đến kết quả nhiệm vụ và sáng kiến, thông tin hiện có cho thấy sự phù hợp về nội dung, nhưng cần xác minh văn bản công nhận sáng kiến và tài liệu đánh giá kết quả công tác. Như vậy, hồ sơ chưa đáp ứng đầy đủ toàn bộ các tiêu chí được cung cấp."
+  },
+  {
+    "instruction": {
+      "name": "Bùi Thị H",
+      "loai_xet": "Bằng khen của Chủ tịch UBND thành phố",
+      "mapped_results": {
+        "DANH_HIEU_THI_DUA": [
+          {"input": "Đạt danh hiệu Chiến sĩ thi đua cơ sở năm 2022 và 2023", "matches": []}
+        ],
+        "KET_QUA_DANH_GIA": [
+          {"input": "Hoàn thành xuất sắc nhiệm vụ năm 2022 và 2023", "matches": []}
+        ],
+        "SANG_KIEN_NCKH": [
+          {"input": "Có 1 sáng kiến được công nhận cấp thành phố", "matches": []},
+          {"input": "Có 1 đề tài nghiên cứu khoa học cấp cơ sở được nghiệm thu loại tốt", "matches": []}
+        ],
+        "HINH_THUC_KHEN_THUONG": [
+          {"input": "Được tặng Bằng khen của Bộ trưởng năm 2023", "matches": []}
+        ]
+      },
+      "criteria": [
+        {
+          "article_id": 9,
+          "section_id": 1,
+          "point_label": "a",
+          "path": [
+            {"head": "Cá nhân", "relation": "đạt danh hiệu", "tail": "Chiến sĩ thi đua cơ sở"},
+            {"head": "Cá nhân", "relation": "trong", "tail": "02 năm liên tục"}
+          ]
+        },
+        {
+          "article_id": 9,
+          "section_id": 2,
+          "point_label": "b",
+          "path": [
+            {"head": "Cá nhân", "relation": "được đánh giá", "tail": "Hoàn thành xuất sắc nhiệm vụ"},
+            {"head": "Cá nhân", "relation": "có", "tail": "sáng kiến được công nhận"}
+          ]
+        }
+      ]
+    },
+    "response": "Qua đối chiếu, cá nhân Bùi Thị H có nhiều thành tích phù hợp với các tiêu chí xét khen thưởng. Cá nhân đạt danh hiệu Chiến sĩ thi đua cơ sở trong hai năm liên tục 2022 và 2023, đồng thời được đánh giá hoàn thành xuất sắc nhiệm vụ trong cả hai năm. Về thành tích sáng kiến và nghiên cứu khoa học, hồ sơ ghi nhận một sáng kiến được công nhận cấp thành phố và một đề tài nghiên cứu khoa học cấp cơ sở được nghiệm thu loại tốt. Các thành tích này có liên quan đến yêu cầu về sáng kiến được công nhận. Ngoài ra, cá nhân được tặng Bằng khen của Bộ trưởng năm 2023. Tuy nhiên, cần kiểm tra quyết định công nhận sáng kiến, kết quả nghiệm thu đề tài và các tài liệu đánh giá để xác định chính xác mức độ đáp ứng. Nhìn chung, hồ sơ có nhiều căn cứ phù hợp với các tiêu chí được cung cấp."
+  },
+  {
+    "instruction": {
+      "name": "Nguyễn Thị K",
+      "loai_xet": "Bằng khen của Chủ tịch UBND thành phố",
+      "mapped_results": {
+        "DANH_HIEU_THI_DUA": [
+          {"input": "Đạt danh hiệu Chiến sĩ thi đua cơ sở năm 2021 và 2022", "matches": []},
+          {"input": "Đạt danh hiệu Lao động tiên tiến năm 2023", "matches": []}
+        ],
+        "KET_QUA_DANH_GIA": [
+          {"input": "Hoàn thành xuất sắc nhiệm vụ năm 2021", "matches": []},
+          {"input": "Hoàn thành tốt nhiệm vụ năm 2022", "matches": []},
+          {"input": "Hoàn thành xuất sắc nhiệm vụ năm 2023", "matches": []}
+        ],
+        "SANG_KIEN_NCKH": [
+          {"input": "Có 2 sáng kiến được công nhận cấp cơ sở năm 2021", "matches": []},
+          {"input": "Có 1 sáng kiến được đề xuất công nhận năm 2023", "matches": []}
+        ]
+      },
+      "criteria": [
+        {
+          "article_id": 9,
+          "section_id": 1,
+          "point_label": "a",
+          "path": [
+            {"head": "Cá nhân", "relation": "đạt danh hiệu", "tail": "Chiến sĩ thi đua cơ sở"},
+            {"head": "Cá nhân", "relation": "trong", "tail": "02 năm liên tục"}
+          ]
+        },
+        {
+          "article_id": 9,
+          "section_id": 2,
+          "point_label": "b",
+          "path": [
+            {"head": "Cá nhân", "relation": "được đánh giá", "tail": "Hoàn thành xuất sắc nhiệm vụ"},
+            {"head": "Cá nhân", "relation": "có", "tail": "sáng kiến được công nhận"}
+          ]
+        }
+      ]
+    },
+    "response": "Thành tích của cá nhân Nguyễn Thị K cho thấy hồ sơ có một số nội dung đáp ứng nhưng chưa đồng đều giữa các năm. Cá nhân đạt danh hiệu Chiến sĩ thi đua cơ sở trong hai năm liên tục 2021 và 2022, đáp ứng yêu cầu về danh hiệu thi đua của tiêu chí thứ nhất. Tuy nhiên, năm 2023 cá nhân chỉ đạt danh hiệu Lao động tiên tiến. Về kết quả thực hiện nhiệm vụ, cá nhân hoàn thành xuất sắc nhiệm vụ trong năm 2021 và 2023, nhưng chỉ hoàn thành tốt nhiệm vụ năm 2022. Hồ sơ có hai sáng kiến được công nhận cấp cơ sở năm 2021, trong khi sáng kiến năm 2023 mới ở mức đề xuất công nhận. Do đó, cần xem xét phạm vi thời gian áp dụng của các thành tích và bổ sung minh chứng liên quan. Chưa đủ cơ sở để kết luận hồ sơ đáp ứng toàn bộ các tiêu chí xét khen thưởng."
+  },
+  {
+    "instruction": {
+      "name": "Trương Văn M",
+      "loai_xet": "Bằng khen của Chủ tịch UBND thành phố",
+      "mapped_results": {
+        "DANH_HIEU_THI_DUA": [
+          {"input": "Đạt danh hiệu Chiến sĩ thi đua cơ sở năm 2022 và 2023", "matches": []}
+        ],
+        "KET_QUA_DANH_GIA": [
+          {"input": "Hoàn thành xuất sắc nhiệm vụ năm 2022 và 2023", "matches": []}
+        ],
+        "SANG_KIEN_NCKH": [
+          {"input": "Có 2 sáng kiến được công nhận cấp cơ sở và áp dụng trong thực tiễn", "matches": []},
+          {"input": "Có 1 đề tài nghiên cứu khoa học cấp thành phố được nghiệm thu", "matches": []}
+        ],
+        "HINH_THUC_KHEN_THUONG": [
+          {"input": "Được tặng Giấy khen của Giám đốc Sở năm 2022 và 2023", "matches": []}
+        ]
+      },
+      "criteria": [
+        {
+          "article_id": 9,
+          "section_id": 1,
+          "point_label": "a",
+          "path": [
+            {"head": "Cá nhân", "relation": "đạt danh hiệu", "tail": "Chiến sĩ thi đua cơ sở"},
+            {"head": "Cá nhân", "relation": "trong", "tail": "02 năm liên tục"}
+          ]
+        },
+        {
+          "article_id": 9,
+          "section_id": 2,
+          "point_label": "b",
+          "path": [
+            {"head": "Cá nhân", "relation": "được đánh giá", "tail": "Hoàn thành xuất sắc nhiệm vụ"},
+            {"head": "Cá nhân", "relation": "có", "tail": "sáng kiến được công nhận"}
+          ]
+        }
+      ]
+    },
+    "response": "Hồ sơ của cá nhân Trương Văn M thể hiện sự phù hợp với các tiêu chí xét khen thưởng được cung cấp. Cụ thể, cá nhân đạt danh hiệu Chiến sĩ thi đua cơ sở trong hai năm liên tục 2022 và 2023, đồng thời được đánh giá hoàn thành xuất sắc nhiệm vụ trong cả hai năm. Ngoài ra, cá nhân có hai sáng kiến được công nhận cấp cơ sở và áp dụng trong thực tiễn, cùng một đề tài nghiên cứu khoa học cấp thành phố đã được nghiệm thu. Những thành tích này là căn cứ tích cực khi đối chiếu với yêu cầu về kết quả thực hiện nhiệm vụ và sáng kiến. Cá nhân còn được tặng Giấy khen của Giám đốc Sở trong cả hai năm. Cần tiếp tục xác minh các quyết định công nhận danh hiệu, sáng kiến và tài liệu nghiệm thu đề tài. Với dữ liệu hiện có, hồ sơ thể hiện sự đáp ứng các nội dung tiêu chí được cung cấp."
+  }
+]
+
+
+

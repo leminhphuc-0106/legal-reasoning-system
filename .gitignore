@@ -1,21 +1,17 @@
 # =========================================================
-# .gitignore
-# Mục tiêu: không đưa các thư mục sinh ra khi chạy, môi trường ảo,
-# model, dữ liệu lớn và file tạm vào repository.
+# Environment & secrets
 # =========================================================
-
-# ---------- Environment variables ----------
 .env
 .env.*
 !.env.example
 
-# ---------- Python virtual environments ----------
+# =========================================================
+# Python
+# =========================================================
 venv/
 .venv/
 env/
 ENV/
-
-# ---------- Python cache / build ----------
 __pycache__/
 *.py[cod]
 *.pyo
@@ -27,101 +23,86 @@ dist/
 .mypy_cache/
 .ruff_cache/
 .ipynb_checkpoints/
+**/.cache/
 
-# ---------- Dữ liệu và model lớn ở thư mục gốc (giữ cả biến thể chữ hoa/thường) ----------
-/models/
-/Models/
-/data/
-/Data/
-/data_test/
-/Data_test/
-/Dataset/
-/dataset/
-/offload/
-/offloads/
-
-# ---------- File model / archive lớn ----------
-*.bin
-*.safetensors
-*.ckpt
-*.pt
-*.pth
-*.onnx
-*.zip
-*.7z
-*.rar
-
-# ---------- Kết quả sinh ra từ pipeline ----------
-app/result/chunking/
-app/result/filter_sentences/
-app/result/ner_rel/
-app/result/full_pipeline/
-
-# ---------- Front-end ----------
+# =========================================================
+# Frontend
+# =========================================================
 node_modules/
-front-end/dist/
-front-end/.vite/
-front-end/coverage/
+frontend/dist/
+frontend/.vite/
+frontend/coverage/
 *.local
 
-# ---------- Log và file hệ điều hành ----------
-*.log
-.DS_Store
-Thumbs.db
-desktop.ini
-
-# ---------- Dump / text tạm ----------
-*.txt
-*.json
-data_criteria
-
-
-
-# ==============================
-# MODEL CHECKPOINTS
-# ==============================
-
-# Các thư mục checkpoint ở mọi cấp
+# =========================================================
+# Model checkpoints, weights & archives
+# =========================================================
 **/checkpoint/
 **/checkpoints/
+**/Checkpoint/
+**/Checkpoints/
 **/checkpoint-*/
 **/checkpoint_*/
-
-# Các file trọng số mô hình
+models/
+offload/
+*.bin
+*.safetensors
+*.ckpt
 *.pt
 *.pth
-*.ckpt
-*.safetensors
-*.bin
 *.onnx
 *.h5
 *.hdf5
 *.model
+*.zip
+*.7z
+*.rar
 
-# ==============================
-# TRAINING OUTPUTS
-# ==============================
-
-# Thư mục lưu kết quả huấn luyện
+# =========================================================
+# Training outputs
+# =========================================================
 **/runs/
 **/outputs/
 **/wandb/
 
-# ==============================
-# MODEL CACHE
-# ==============================
+# =========================================================
+# Generated pipeline results
+# =========================================================
+app/result/chunking/
+app/result/filter_sentences/
+app/result/ner_rel/
+app/result/full_pipeline/
+app/result/timings/
 
-**/.cache/
-**/huggingface_cache/
-mermaid-diagram.png
-result
-
-**/.
-*.ipynb
-
+# =========================================================
+# Data (not part of app / frontend / training)
+# =========================================================
+/Dataset/
+/dataset/
+/data/
+/Data/
+/data_test/
+/Data_test/
+/data_criteria/
+/data_profile/
+/result/
+/Output/
+/TEST/
+/Hoso-Xet-Mau/
+/NEW/
+/VB-Quydinh-Thidua-Khenthuong/
+/Fine-Tune-GLiNER/
+/offload/
+/test.py
 app/test.py
+*.png
+/.vscode/
+/Neo4j-*.txt
 
-code.png
-VB-Quydinh-Thidua-Khenthuong
-
-NEW
+# =========================================================
+# Logs & OS files
+# =========================================================
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini

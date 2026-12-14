@@ -1,0 +1,258 @@
+[
+  {
+    "input": "Điều 27 Luật Thi đua, Khen thưởng quy định tiêu chuẩn danh hiệu 'Tập thể lao động xuất sắc' như sau: a) Hoàn thành xuất sắc nhiệm vụ được giao;",
+    "output": "Tập thể được tặng danh hiệu 'Tập thể lao động xuất sắc' khi hoàn thành xuất sắc nhiệm vụ được giao."
+  },
+  {
+    "input": "Điều 27 Luật Thi đua, Khen thưởng quy định tiêu chuẩn danh hiệu 'Tập thể lao động xuất sắc' như sau: b) Tích cực tham gia phong trào thi đua thường xuyên, thiết thực, hiệu quả;",
+    "output": "Tập thể được tặng danh hiệu 'Tập thể lao động xuất sắc' khi tích cực tham gia phong trào thi đua thường xuyên, thiết thực, hiệu quả."
+  },
+  {
+    "input": "Điều 27 Luật Thi đua, Khen thưởng quy định tiêu chuẩn danh hiệu 'Tập thể lao động xuất sắc' như sau: c) Có 100% cá nhân trong tập thể hoàn thành nhiệm vụ được giao, trong đó có ít nhất là 70% cá nhân đạt danh hiệu 'Lao động tiên tiến';",
+    "output": "Tập thể được tặng danh hiệu 'Tập thể lao động xuất sắc' khi 100% cá nhân trong tập thể hoàn thành nhiệm vụ được giao.\nTập thể được tặng danh hiệu 'Tập thể lao động xuất sắc' khi có ít nhất 70% cá nhân trong tập thể đạt danh hiệu 'Lao động tiên tiến'."
+  },
+  {
+    "input": "Điều 27 Luật Thi đua, Khen thưởng quy định tiêu chuẩn danh hiệu 'Tập thể lao động xuất sắc' như sau: d) Có cá nhân đạt danh hiệu 'Chiến sĩ thi đua cơ sở';",
+    "output": "Tập thể được tặng danh hiệu 'Tập thể lao động xuất sắc' khi có cá nhân đạt danh hiệu 'Chiến sĩ thi đua cơ sở'."
+  },
+  {
+    "input": "Điều 27 Luật Thi đua, Khen thưởng quy định tiêu chuẩn danh hiệu 'Tập thể lao động xuất sắc' như sau: đ) Nội bộ đoàn kết, gương mẫu chấp hành tốt chủ trương của Đảng, chính sách, pháp luật của Nhà nước.",
+    "output": "Tập thể được tặng danh hiệu 'Tập thể lao động xuất sắc' khi nội bộ đoàn kết.\nTập thể được tặng danh hiệu 'Tập thể lao động xuất sắc' khi gương mẫu chấp hành tốt chủ trương của Đảng, chính sách, pháp luật của Nhà nước."
+  },
+  {
+    "input": "Danh hiệu 'Tập thể lao động xuất sắc' được xét tặng hằng năm cho tập thể đạt tiêu chuẩn: Có 100% cá nhân trong tập thể hoàn thành nhiệm vụ được giao, trong đó có ít nhất 70% cá nhân đạt danh hiệu 'Lao động tiên tiến'.",
+    "output": "Tập thể được tặng danh hiệu 'Tập thể lao động xuất sắc' khi 100% cá nhân trong tập thể hoàn thành nhiệm vụ được giao.\nTập thể được tặng danh hiệu 'Tập thể lao động xuất sắc' khi có ít nhất 70% cá nhân đạt danh hiệu 'Lao động tiên tiến'."
+  },
+  {
+    "input": "Tiêu chuẩn danh hiệu 'Tập thể lao động xuất sắc': Có 100% cá nhân trong tập thể hoàn thành nhiệm vụ được giao; có ít nhất 70% cá nhân đạt danh hiệu 'Lao động tiên tiến'; có cá nhân đạt danh hiệu 'Chiến sĩ thi đua cơ sở'.",
+    "output": "Tập thể được tặng danh hiệu 'Tập thể lao động xuất sắc' khi 100% cá nhân trong tập thể hoàn thành nhiệm vụ được giao.\nTập thể được tặng danh hiệu 'Tập thể lao động xuất sắc' khi có ít nhất 70% cá nhân đạt danh hiệu 'Lao động tiên tiến'.\nTập thể được tặng danh hiệu 'Tập thể lao động xuất sắc' khi có cá nhân đạt danh hiệu 'Chiến sĩ thi đua cơ sở'."
+  },
+  {
+    "input": "Điều 12 Tiêu chuẩn công nhận danh hiệu 'Tập thể lao động tiên tiến': 1. Hoàn thành tốt nhiệm vụ theo kế hoạch và các yêu cầu phát sinh;",
+    "output": "Tập thể được tặng danh hiệu 'Tập thể lao động tiên tiến' khi hoàn thành tốt nhiệm vụ theo kế hoạch và các yêu cầu phát sinh."
+  },
+  {
+    "input": "Điều 12 Tiêu chuẩn công nhận danh hiệu 'Tập thể lao động tiên tiến': 2. Có phong trào thi đua thường xuyên, thiết thực, có hiệu quả;",
+    "output": "Tập thể được tặng danh hiệu 'Tập thể lao động tiên tiến' khi có phong trào thi đua thường xuyên, thiết thực, có hiệu quả."
+  },
+  {
+    "input": "Điều 12 Tiêu chuẩn công nhận danh hiệu 'Tập thể lao động tiên tiến': 3. Có trên 50% cá nhân trong tập thể đạt danh hiệu 'Lao động tiên tiến' và không có cá nhân bị kỷ luật từ hình thức cảnh cáo trở lên.",
+    "output": "Tập thể được tặng danh hiệu 'Tập thể lao động tiên tiến' khi có trên 50% cá nhân trong tập thể đạt danh hiệu 'Lao động tiên tiến'.\nTập thể được tặng danh hiệu 'Tập thể lao động tiên tiến' khi không có cá nhân bị kỷ luật từ hình thức cảnh cáo trở lên."
+  },
+  {
+    "input": "Danh hiệu 'Tập thể lao động tiên tiến' để tặng hằng năm cho tập thể đạt các tiêu chuẩn sau đây: a) Hoàn thành tốt nhiệm vụ được giao; b) Tham gia đầy đủ các phong trào thi đua do cấp trên phát động; c) Có ít nhất là 70% cá nhân trong tập thể đạt danh hiệu 'Lao động tiên tiến' và không có cá nhân bị kỷ luật từ hình thức cảnh cáo trở lên.",
+    "output": "Tập thể được tặng danh hiệu 'Tập thể lao động tiên tiến' khi hoàn thành tốt nhiệm vụ được giao.\nTập thể được tặng danh hiệu 'Tập thể lao động tiên tiến' khi tham gia đầy đủ các phong trào thi đua do cấp trên phát động.\nTập thể được tặng danh hiệu 'Tập thể lao động tiên tiến' khi có ít nhất 70% cá nhân trong tập thể đạt danh hiệu 'Lao động tiên tiến'.\nTập thể được tặng danh hiệu 'Tập thể lao động tiên tiến' khi không có cá nhân bị kỷ luật từ hình thức cảnh cáo trở lên."
+  },
+  {
+    "input": "Danh hiệu 'Lao động tiên tiến' để tặng cho cá nhân đạt các tiêu chuẩn sau đây: a) Gương mẫu chấp hành tốt chủ trương của Đảng, chính sách pháp luật của Nhà nước; có đạo đức, lối sống lành mạnh;",
+    "output": "Cá nhân được tặng danh hiệu 'Lao động tiên tiến' khi gương mẫu chấp hành tốt chủ trương của Đảng, chính sách pháp luật của Nhà nước.\nCá nhân được tặng danh hiệu 'Lao động tiên tiến' khi có đạo đức, lối sống lành mạnh."
+  },
+  {
+    "input": "Danh hiệu 'Lao động tiên tiến' để tặng cho cá nhân đạt tiêu chuẩn: b) Được đánh giá, xếp loại hoàn thành tốt nhiệm vụ trở lên;",
+    "output": "Cá nhân được tặng danh hiệu 'Lao động tiên tiến' khi được đánh giá, xếp loại hoàn thành tốt nhiệm vụ trở lên."
+  },
+  {
+    "input": "Danh hiệu 'Lao động tiên tiến' để tặng cho cá nhân đạt tiêu chuẩn: c) Tích cực hưởng ứng và tham gia các phong trào thi đua do cấp trên phát động.",
+    "output": "Cá nhân được tặng danh hiệu 'Lao động tiên tiến' khi tích cực hưởng ứng và tham gia các phong trào thi đua do cấp trên phát động."
+  },
+  {
+    "input": "Danh hiệu 'Lao động tiên tiến' để tặng cho cán bộ, công chức, viên chức, người lao động đạt các tiêu chuẩn: Hoàn thành tốt nhiệm vụ trở lên; có tinh thần tự lực, tự cường, đoàn kết, tương trợ, tích cực tham gia phong trào thi đua.",
+    "output": "Cá nhân được tặng danh hiệu 'Lao động tiên tiến' khi hoàn thành tốt nhiệm vụ trở lên.\nCá nhân được tặng danh hiệu 'Lao động tiên tiến' khi có tinh thần tự lực, tự cường, đoàn kết, tương trợ.\nCá nhân được tặng danh hiệu 'Lao động tiên tiến' khi tích cực tham gia phong trào thi đua."
+  },
+  {
+    "input": "Danh hiệu 'Chiến sĩ thi đua cơ sở' để tặng cho cá nhân đạt một trong các tiêu chuẩn sau đây: a) Được đánh giá hoàn thành xuất sắc nhiệm vụ;",
+    "output": "Cá nhân được tặng danh hiệu 'Chiến sĩ thi đua cơ sở' khi được đánh giá hoàn thành xuất sắc nhiệm vụ."
+  },
+  {
+    "input": "Danh hiệu 'Chiến sĩ thi đua cơ sở' để tặng cho cá nhân đạt một trong các tiêu chuẩn sau đây: b) Đạt tiêu chuẩn danh hiệu 'Lao động tiên tiến' hoặc 'Chiến sĩ tiên tiến' và có sáng kiến được cơ sở công nhận;",
+    "output": "Cá nhân được tặng danh hiệu 'Chiến sĩ thi đua cơ sở' khi đạt tiêu chuẩn danh hiệu 'Lao động tiên tiến' hoặc 'Chiến sĩ tiên tiến'.\nCá nhân được tặng danh hiệu 'Chiến sĩ thi đua cơ sở' khi có sáng kiến được cơ sở công nhận."
+  },
+  {
+    "input": "Danh hiệu 'Chiến sĩ thi đua cơ sở' để tặng cho cá nhân đạt một trong các tiêu chuẩn sau đây: c) Đạt tiêu chuẩn danh hiệu 'Lao động tiên tiến' hoặc 'Chiến sĩ tiên tiến' và có nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo được đánh giá hiệu quả.",
+    "output": "Cá nhân được tặng danh hiệu 'Chiến sĩ thi đua cơ sở' khi đạt tiêu chuẩn danh hiệu 'Lao động tiên tiến' hoặc 'Chiến sĩ tiên tiến'.\nCá nhân được tặng danh hiệu 'Chiến sĩ thi đua cơ sở' khi có nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo được đánh giá hiệu quả."
+  },
+  {
+    "input": "Danh hiệu 'Chiến sĩ thi đua cơ sở' để tặng cho cá nhân đạt một trong các tiêu chuẩn sau đây: d) Đạt tiêu chuẩn danh hiệu 'Lao động tiên tiến' hoặc 'Chiến sĩ tiên tiến' và mưu trí, sáng tạo trong chiến đấu, phục vụ chiến đấu được đơn vị công nhận.",
+    "output": "Cá nhân được tặng danh hiệu 'Chiến sĩ thi đua cơ sở' khi đạt tiêu chuẩn danh hiệu 'Lao động tiên tiến' hoặc 'Chiến sĩ tiên tiến'.\nCá nhân được tặng danh hiệu 'Chiến sĩ thi đua cơ sở' khi mưu trí, sáng tạo trong chiến đấu, phục vụ chiến đấu được đơn vị công nhận."
+  },
+  {
+    "input": "Danh hiệu 'Chiến sĩ thi đua cơ sở' xét tặng cho cá nhân đạt các tiêu chuẩn: 1. Đạt tiêu chuẩn danh hiệu 'Lao động tiên tiến' hoặc 'Chiến sĩ tiên tiến'; 2. Hoàn thành xuất sắc nhiệm vụ hoặc có sáng kiến được cơ sở công nhận.",
+    "output": "Cá nhân được tặng danh hiệu 'Chiến sĩ thi đua cơ sở' khi đạt tiêu chuẩn danh hiệu 'Lao động tiên tiến' hoặc 'Chiến sĩ tiên tiến'.\nCá nhân được tặng danh hiệu 'Chiến sĩ thi đua cơ sở' khi hoàn thành xuất sắc nhiệm vụ hoặc có sáng kiến được cơ sở công nhận."
+  },
+  {
+    "input": "Danh hiệu 'Chiến sĩ thi đua toàn quốc' để tặng cho cá nhân có thành tích xuất sắc tiêu biểu được lựa chọn trong số những cá nhân có 02 lần liên tục được tặng danh hiệu 'Chiến sĩ thi đua Bộ, ban, ngành, tỉnh';",
+    "output": "Cá nhân được tặng danh hiệu 'Chiến sĩ thi đua toàn quốc' khi có thành tích xuất sắc tiêu biểu.\nCá nhân được tặng danh hiệu 'Chiến sĩ thi đua toàn quốc' khi có 02 lần liên tục được tặng danh hiệu 'Chiến sĩ thi đua Bộ, ban, ngành, tỉnh'."
+  },
+  {
+    "input": "Danh hiệu 'Chiến sĩ thi đua toàn quốc' để tặng cho cá nhân có sáng kiến đã được áp dụng hiệu quả và có khả năng nhân rộng trong toàn quốc hoặc có nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo được đánh giá hiệu quả.",
+    "output": "Cá nhân được tặng danh hiệu 'Chiến sĩ thi đua toàn quốc' khi có sáng kiến đã được áp dụng hiệu quả và có khả năng nhân rộng trong toàn quốc.\nCá nhân được tặng danh hiệu 'Chiến sĩ thi đua toàn quốc' khi có nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo được đánh giá hiệu quả."
+  },
+  {
+    "input": "'Bằng khen của Thủ tướng Chính phủ' để tặng cho tập thể gương mẫu chấp hành tốt chủ trương của Đảng, chính sách, pháp luật của Nhà nước, nội bộ đoàn kết và đạt một trong các tiêu chuẩn: a) Lập được thành tích đột xuất, có phạm vi ảnh hưởng trong bộ, ban, ngành, tỉnh;",
+    "output": "Tập thể được tặng 'Bằng khen của Thủ tướng Chính phủ' khi gương mẫu chấp hành tốt chủ trương của Đảng, chính sách, pháp luật của Nhà nước.\nTập thể được tặng 'Bằng khen của Thủ tướng Chính phủ' khi nội bộ đoàn kết.\nTập thể được tặng 'Bằng khen của Thủ tướng Chính phủ' khi lập được thành tích đột xuất, có phạm vi ảnh hưởng trong bộ, ban, ngành, tỉnh."
+  },
+  {
+    "input": "'Bằng khen của Thủ tướng Chính phủ' để tặng cho tập thể đạt một trong các tiêu chuẩn: b) Có đóng góp vào sự phát triển kinh tế - xã hội, quốc phòng, an ninh của đất nước, ứng dụng tiến bộ khoa học, kỹ thuật, công tác xã hội, từ thiện nhân đạo;",
+    "output": "Tập thể được tặng 'Bằng khen của Thủ tướng Chính phủ' khi có đóng góp vào sự phát triển kinh tế - xã hội, quốc phòng, an ninh của đất nước.\nTập thể được tặng 'Bằng khen của Thủ tướng Chính phủ' khi ứng dụng tiến bộ khoa học, kỹ thuật, công tác xã hội, từ thiện nhân đạo."
+  },
+  {
+    "input": "'Bằng khen của Thủ tướng Chính phủ' để tặng cho tập thể đạt một trong các tiêu chuẩn: c) Có thành tích xuất sắc tiêu biểu được bình xét trong cụm, khối thi đua do Hội đồng Thi đua - Khen thưởng Trung ương tổ chức;",
+    "output": "Tập thể được tặng 'Bằng khen của Thủ tướng Chính phủ' khi có thành tích xuất sắc tiêu biểu được bình xét trong cụm, khối thi đua do Hội đồng Thi đua - Khen thưởng Trung ương tổ chức."
+  },
+  {
+    "input": "'Bằng khen của Thủ tướng Chính phủ' để tặng cho tập thể đạt một trong các tiêu chuẩn: d) Có thành tích xuất sắc tiêu biểu, được bình xét khi sơ kết, tổng kết phong trào thi đua do Chủ tịch nước, Thủ tướng Chính phủ phát động hoặc phong trào thi đua do Bộ Nội vụ phát động có thời gian thực hiện từ 03 năm trở lên;",
+    "output": "Tập thể được tặng 'Bằng khen của Thủ tướng Chính phủ' khi có thành tích xuất sắc tiêu biểu được bình xét khi sơ kết, tổng kết phong trào thi đua do Chủ tịch nước hoặc Thủ tướng Chính phủ phát động.\nTập thể được tặng 'Bằng khen của Thủ tướng Chính phủ' khi có thành tích xuất sắc tiêu biểu được bình xét khi sơ kết, tổng kết phong trào thi đua do Bộ Nội vụ phát động có thời gian thực hiện từ 03 năm trở lên."
+  },
+  {
+    "input": "'Bằng khen của Thủ tướng Chính phủ' để tặng cho tập thể đạt một trong các tiêu chuẩn: đ) Có thành tích xuất sắc trong phục vụ nhiệm vụ chính trị của Đảng, Nhà nước;",
+    "output": "Tập thể được tặng 'Bằng khen của Thủ tướng Chính phủ' khi có thành tích xuất sắc trong phục vụ nhiệm vụ chính trị của Đảng, Nhà nước."
+  },
+  {
+    "input": "'Bằng khen của Thủ tướng Chính phủ' để tặng cho tập thể đạt một trong các tiêu chuẩn: e) Đã được tặng bằng khen của bộ, ban, ngành, tỉnh và sau đó có liên tục từ 05 năm trở lên đến thời điểm đề nghị được công nhận hoàn thành xuất sắc nhiệm vụ hoặc đạt danh hiệu 'Tập thể lao động xuất sắc', trong thời gian đó có 01 lần được tặng cờ thi đua của bộ, ban, ngành, tỉnh hoặc có 02 lần được tặng bằng khen của bộ, ban, ngành, tỉnh.",
+    "output": "Tập thể được tặng 'Bằng khen của Thủ tướng Chính phủ' khi đã được tặng bằng khen của bộ, ban, ngành, tỉnh.\nTập thể được tặng 'Bằng khen của Thủ tướng Chính phủ' khi có liên tục từ 05 năm trở lên đến thời điểm đề nghị được công nhận hoàn thành xuất sắc nhiệm vụ hoặc đạt danh hiệu 'Tập thể lao động xuất sắc'.\nTập thể được tặng 'Bằng khen của Thủ tướng Chính phủ' khi trong thời gian đó có 01 lần được tặng cờ thi đua của bộ, ban, ngành, tỉnh hoặc có 02 lần được tặng bằng khen của bộ, ban, ngành, tỉnh."
+  },
+  {
+    "input": "Danh hiệu 'Cờ thi đua của Chính phủ' được xét tặng cho tập thể có thành tích xuất sắc, hoàn thành vượt các chỉ tiêu thi đua và nhiệm vụ được giao trong năm;",
+    "output": "Tập thể được tặng danh hiệu 'Cờ thi đua của Chính phủ' khi có thành tích xuất sắc, hoàn thành vượt các chỉ tiêu thi đua và nhiệm vụ được giao trong năm."
+  },
+  {
+    "input": "Danh hiệu 'Cờ thi đua của Chính phủ' được xét tặng cho tập thể có nội bộ đoàn kết; tổ chức đảng, đoàn thể trong sạch, vững mạnh; đi đầu trong việc thực hành tiết kiệm, chống lãng phí, phòng, chống tham nhũng.",
+    "output": "Tập thể được tặng danh hiệu 'Cờ thi đua của Chính phủ' khi nội bộ đoàn kết.\nTập thể được tặng danh hiệu 'Cờ thi đua của Chính phủ' khi tổ chức đảng, đoàn thể trong sạch, vững mạnh.\nTập thể được tặng danh hiệu 'Cờ thi đua của Chính phủ' khi đi đầu trong việc thực hành tiết kiệm, chống lãng phí, phòng, chống tham nhũng."
+  },
+  {
+    "input": "Danh hiệu 'Cờ thi đua của Chính phủ' được xét tặng cho tập thể có thành tích xuất sắc trong phát triển kinh tế - xã hội, bảo đảm quốc phòng, an ninh; thực hiện tốt chủ trương của Đảng, chính sách, pháp luật của Nhà nước.",
+    "output": "Tập thể được tặng danh hiệu 'Cờ thi đua của Chính phủ' khi có thành tích xuất sắc trong phát triển kinh tế - xã hội, bảo đảm quốc phòng, an ninh.\nTập thể được tặng danh hiệu 'Cờ thi đua của Chính phủ' khi thực hiện tốt chủ trương của Đảng, chính sách, pháp luật của Nhà nước."
+  },
+  {
+    "input": "'Bằng khen của Bộ trưởng Bộ Quốc phòng' để tặng cho cá nhân đạt một trong các tiêu chuẩn: a) Có thành tích xuất sắc được bình xét trong phong trào thi đua do Bộ Quốc phòng phát động, tổ chức hoặc đạt kết quả cao trong hội thi, hội thao, hội diễn, diễn tập;",
+    "output": "Cá nhân được tặng 'Bằng khen của Bộ trưởng Bộ Quốc phòng' khi có thành tích xuất sắc được bình xét trong phong trào thi đua do Bộ Quốc phòng phát động, tổ chức.\nCá nhân được tặng 'Bằng khen của Bộ trưởng Bộ Quốc phòng' khi đạt kết quả cao trong hội thi, hội thao, hội diễn, diễn tập."
+  },
+  {
+    "input": "'Bằng khen của Bộ trưởng Bộ Quốc phòng' để tặng cho cá nhân đạt một trong các tiêu chuẩn: b) Lập được thành tích xuất sắc đột xuất, có phạm vi ảnh hưởng trong từng lĩnh vực thuộc phạm vi quản lý của Bộ Quốc phòng, ngành Cơ yếu;",
+    "output": "Cá nhân được tặng 'Bằng khen của Bộ trưởng Bộ Quốc phòng' khi lập được thành tích xuất sắc đột xuất, có phạm vi ảnh hưởng trong từng lĩnh vực thuộc phạm vi quản lý của Bộ Quốc phòng, ngành Cơ yếu."
+  },
+  {
+    "input": "'Bằng khen của Bộ trưởng Bộ Quốc phòng' để tặng cho cá nhân đạt một trong các tiêu chuẩn: c) Có đóng góp tích cực đối với quốc phòng, an ninh, ứng dụng tiến bộ khoa học, kỹ thuật, sự phát triển kinh tế - xã hội;",
+    "output": "Cá nhân được tặng 'Bằng khen của Bộ trưởng Bộ Quốc phòng' khi có đóng góp tích cực đối với quốc phòng, an ninh.\nCá nhân được tặng 'Bằng khen của Bộ trưởng Bộ Quốc phòng' khi ứng dụng tiến bộ khoa học, kỹ thuật, sự phát triển kinh tế - xã hội."
+  },
+  {
+    "input": "'Bằng khen của Bộ trưởng Bộ Quốc phòng' để tặng cho cá nhân đạt một trong các tiêu chuẩn: đ) Có 02 lần liên tục được tặng danh hiệu 'Chiến sĩ thi đua cơ sở' hoặc có từ 02 năm liên tục trở lên được công nhận hoàn thành xuất sắc nhiệm vụ.",
+    "output": "Cá nhân được tặng 'Bằng khen của Bộ trưởng Bộ Quốc phòng' khi có 02 lần liên tục được tặng danh hiệu 'Chiến sĩ thi đua cơ sở'.\nCá nhân được tặng 'Bằng khen của Bộ trưởng Bộ Quốc phòng' khi có từ 02 năm liên tục trở lên được công nhận hoàn thành xuất sắc nhiệm vụ."
+  },
+  {
+    "input": "'Huân chương Lao động' hạng ba để tặng cho tập thể đạt một trong các tiêu chuẩn: a) Có 5 năm liên tục đạt danh hiệu 'Tập thể lao động xuất sắc' hoặc 'Đơn vị quyết thắng' và có một lần được tặng Cờ thi đua cấp bộ, ngành, tỉnh, đoàn thể trung ương hoặc một lần được tặng 'Bằng khen của Thủ tướng Chính phủ';",
+    "output": "Tập thể được tặng 'Huân chương Lao động' hạng ba khi có 5 năm liên tục đạt danh hiệu 'Tập thể lao động xuất sắc' hoặc 'Đơn vị quyết thắng'.\nTập thể được tặng 'Huân chương Lao động' hạng ba khi có một lần được tặng Cờ thi đua cấp bộ, ngành, tỉnh, đoàn thể trung ương hoặc một lần được tặng 'Bằng khen của Thủ tướng Chính phủ'."
+  },
+  {
+    "input": "'Huân chương Lao động' hạng ba để tặng cho tập thể đạt một trong các tiêu chuẩn: b) Lập được thành tích xuất sắc đột xuất.",
+    "output": "Tập thể được tặng 'Huân chương Lao động' hạng ba khi lập được thành tích xuất sắc đột xuất."
+  },
+  {
+    "input": "Giấy khen của Thủ trưởng cơ quan chuyên môn thuộc Ủy ban nhân dân tỉnh để tặng cho tập thể đạt tiêu chuẩn: a) Hoàn thành tốt nhiệm vụ trở lên; nội bộ đoàn kết; thực hiện tốt pháp luật về phòng, chống tham nhũng, thực hành tiết kiệm, chống lãng phí;",
+    "output": "Tập thể được tặng Giấy khen của Thủ trưởng cơ quan chuyên môn thuộc Ủy ban nhân dân tỉnh khi hoàn thành tốt nhiệm vụ trở lên.\nTập thể được tặng Giấy khen của Thủ trưởng cơ quan chuyên môn thuộc Ủy ban nhân dân tỉnh khi nội bộ đoàn kết.\nTập thể được tặng Giấy khen của Thủ trưởng cơ quan chuyên môn thuộc Ủy ban nhân dân tỉnh khi thực hiện tốt pháp luật về phòng, chống tham nhũng, thực hành tiết kiệm, chống lãng phí."
+  },
+  {
+    "input": "Giấy khen của Thủ trưởng cơ quan chuyên môn thuộc Ủy ban nhân dân tỉnh để tặng cho tập thể đạt tiêu chuẩn: b) Có thành tích xuất sắc được bình xét trong các phong trào thi đua, trong thực hiện nhiệm vụ khi sơ kết, tổng kết các chương trình theo kế hoạch công tác do cơ quan, đơn vị phát động;",
+    "output": "Tập thể được tặng Giấy khen của Thủ trưởng cơ quan chuyên môn thuộc Ủy ban nhân dân tỉnh khi có thành tích xuất sắc được bình xét trong các phong trào thi đua, trong thực hiện nhiệm vụ khi sơ kết, tổng kết các chương trình theo kế hoạch công tác do cơ quan, đơn vị phát động."
+  },
+  {
+    "input": "Giấy khen của Thủ trưởng cơ quan chuyên môn thuộc Ủy ban nhân dân tỉnh để tặng cho tập thể đạt tiêu chuẩn: c) Lập được thành tích xuất sắc đột xuất có ảnh hưởng ở một trong các lĩnh vực thuộc phạm vi quản lý của cơ quan, đơn vị.",
+    "output": "Tập thể được tặng Giấy khen của Thủ trưởng cơ quan chuyên môn thuộc Ủy ban nhân dân tỉnh khi lập được thành tích xuất sắc đột xuất có ảnh hưởng ở một trong các lĩnh vực thuộc phạm vi quản lý của cơ quan, đơn vị."
+  },
+  {
+    "input": "Giấy khen của Chủ tịch Ủy ban nhân dân cấp xã để tặng cho tập thể đạt một trong các tiêu chuẩn: a) Hoàn thành tốt nhiệm vụ trở lên; nội bộ đoàn kết; thực hiện tốt chế độ, chính sách đối với cán bộ, công chức, viên chức, người lao động;",
+    "output": "Tập thể được tặng Giấy khen của Chủ tịch Ủy ban nhân dân cấp xã khi hoàn thành tốt nhiệm vụ trở lên.\nTập thể được tặng Giấy khen của Chủ tịch Ủy ban nhân dân cấp xã khi nội bộ đoàn kết.\nTập thể được tặng Giấy khen của Chủ tịch Ủy ban nhân dân cấp xã khi thực hiện tốt chế độ, chính sách đối với cán bộ, công chức, viên chức, người lao động."
+  },
+  {
+    "input": "Giấy khen của Chủ tịch Ủy ban nhân dân cấp xã để tặng cho tập thể đạt một trong các tiêu chuẩn: b) Có thành tích xuất sắc trong thực hiện nhiệm vụ khi sơ kết, tổng kết chỉ thị, nghị quyết của Đảng, luật, pháp lệnh, nghị định, chương trình theo Kế hoạch của cấp xã.",
+    "output": "Tập thể được tặng Giấy khen của Chủ tịch Ủy ban nhân dân cấp xã khi có thành tích xuất sắc trong thực hiện nhiệm vụ khi sơ kết, tổng kết chỉ thị, nghị quyết của Đảng, luật, pháp lệnh, nghị định, chương trình theo Kế hoạch của cấp xã."
+  },
+  {
+    "input": "Danh hiệu 'Tập thể lao động xuất sắc' được xét tặng cho tập thể đạt tiêu chuẩn: Hoàn thành xuất sắc nhiệm vụ được giao; tích cực tham gia phong trào thi đua thường xuyên, thiết thực, hiệu quả; có 100% cá nhân trong tập thể hoàn thành nhiệm vụ được giao, trong đó có ít nhất là 70% cá nhân đạt danh hiệu 'Lao động tiên tiến'; có cá nhân đạt danh hiệu 'Chiến sĩ thi đua cơ sở'; nội bộ đoàn kết, gương mẫu chấp hành tốt chủ trương của Đảng, chính sách, pháp luật của Nhà nước.",
+    "output": "Tập thể được tặng danh hiệu 'Tập thể lao động xuất sắc' khi hoàn thành xuất sắc nhiệm vụ được giao.\nTập thể được tặng danh hiệu 'Tập thể lao động xuất sắc' khi tích cực tham gia phong trào thi đua thường xuyên, thiết thực, hiệu quả.\nTập thể được tặng danh hiệu 'Tập thể lao động xuất sắc' khi 100% cá nhân trong tập thể hoàn thành nhiệm vụ được giao.\nTập thể được tặng danh hiệu 'Tập thể lao động xuất sắc' khi có ít nhất 70% cá nhân đạt danh hiệu 'Lao động tiên tiến'.\nTập thể được tặng danh hiệu 'Tập thể lao động xuất sắc' khi có cá nhân đạt danh hiệu 'Chiến sĩ thi đua cơ sở'.\nTập thể được tặng danh hiệu 'Tập thể lao động xuất sắc' khi nội bộ đoàn kết.\nTập thể được tặng danh hiệu 'Tập thể lao động xuất sắc' khi gương mẫu chấp hành tốt chủ trương của Đảng, chính sách, pháp luật của Nhà nước."
+  },
+  {
+    "input": "Tiêu chuẩn danh hiệu 'Tập thể lao động tiên tiến' theo Nghị định 98/2023/NĐ-CP: a) Hoàn thành tốt nhiệm vụ được giao; b) Tham gia đầy đủ các phong trào thi đua do cấp trên phát động; c) Có ít nhất là 70% cá nhân trong tập thể đạt danh hiệu 'Lao động tiên tiến'; d) Không có cá nhân bị kỷ luật từ hình thức cảnh cáo trở lên.",
+    "output": "Tập thể được tặng danh hiệu 'Tập thể lao động tiên tiến' khi hoàn thành tốt nhiệm vụ được giao.\nTập thể được tặng danh hiệu 'Tập thể lao động tiên tiến' khi tham gia đầy đủ các phong trào thi đua do cấp trên phát động.\nTập thể được tặng danh hiệu 'Tập thể lao động tiên tiến' khi có ít nhất 70% cá nhân trong tập thể đạt danh hiệu 'Lao động tiên tiến'.\nTập thể được tặng danh hiệu 'Tập thể lao động tiên tiến' khi không có cá nhân bị kỷ luật từ hình thức cảnh cáo trở lên."
+  },
+  {
+    "input": "Danh hiệu 'Lao động tiên tiến' theo quy định: Cá nhân hoàn thành tốt nhiệm vụ trở lên; có tinh thần tự lực, tự cường, đoàn kết, tương trợ; tích cực tham gia phong trào thi đua; gương mẫu chấp hành tốt chủ trương của Đảng, chính sách, pháp luật của Nhà nước.",
+    "output": "Cá nhân được tặng danh hiệu 'Lao động tiên tiến' khi hoàn thành tốt nhiệm vụ trở lên.\nCá nhân được tặng danh hiệu 'Lao động tiên tiến' khi có tinh thần tự lực, tự cường, đoàn kết, tương trợ.\nCá nhân được tặng danh hiệu 'Lao động tiên tiến' khi tích cực tham gia phong trào thi đua.\nCá nhân được tặng danh hiệu 'Lao động tiên tiến' khi gương mẫu chấp hành tốt chủ trương của Đảng, chính sách, pháp luật của Nhà nước."
+  },
+  {
+    "input": "Danh hiệu 'Chiến sĩ thi đua cơ sở' theo Luật số 06/2026/QH16: Cá nhân được đánh giá hoàn thành xuất sắc nhiệm vụ; hoặc đạt tiêu chuẩn danh hiệu 'Lao động tiên tiến' hoặc 'Chiến sĩ tiên tiến' và có sáng kiến được cơ sở công nhận; hoặc đạt tiêu chuẩn danh hiệu 'Lao động tiên tiến' hoặc 'Chiến sĩ tiên tiến' và có nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo được đánh giá hiệu quả; hoặc đạt tiêu chuẩn danh hiệu 'Lao động tiên tiến' hoặc 'Chiến sĩ tiên tiến' và mưu trí, sáng tạo trong chiến đấu, phục vụ chiến đấu được đơn vị công nhận.",
+    "output": "Cá nhân được tặng danh hiệu 'Chiến sĩ thi đua cơ sở' khi được đánh giá hoàn thành xuất sắc nhiệm vụ.\nCá nhân được tặng danh hiệu 'Chiến sĩ thi đua cơ sở' khi đạt tiêu chuẩn danh hiệu 'Lao động tiên tiến' hoặc 'Chiến sĩ tiên tiến' và có sáng kiến được cơ sở công nhận.\nCá nhân được tặng danh hiệu 'Chiến sĩ thi đua cơ sở' khi đạt tiêu chuẩn danh hiệu 'Lao động tiên tiến' hoặc 'Chiến sĩ tiên tiến' và có nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo được đánh giá hiệu quả.\nCá nhân được tặng danh hiệu 'Chiến sĩ thi đua cơ sở' khi đạt tiêu chuẩn danh hiệu 'Lao động tiên tiến' hoặc 'Chiến sĩ tiên tiến' và mưu trí, sáng tạo trong chiến đấu, phục vụ chiến đấu được đơn vị công nhận."
+  },
+  {
+    "input": "Danh hiệu 'Chiến sĩ thi đua toàn quốc' theo Luật số 06/2026/QH16: Cá nhân có thành tích xuất sắc tiêu biểu được lựa chọn trong số những cá nhân có 02 lần liên tục được tặng danh hiệu 'Chiến sĩ thi đua Bộ, ban, ngành, tỉnh'; có sáng kiến đã được áp dụng hiệu quả và có khả năng nhân rộng trong toàn quốc hoặc có nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo được đánh giá hiệu quả.",
+    "output": "Cá nhân được tặng danh hiệu 'Chiến sĩ thi đua toàn quốc' khi có thành tích xuất sắc tiêu biểu.\nCá nhân được tặng danh hiệu 'Chiến sĩ thi đua toàn quốc' khi có 02 lần liên tục được tặng danh hiệu 'Chiến sĩ thi đua Bộ, ban, ngành, tỉnh'.\nCá nhân được tặng danh hiệu 'Chiến sĩ thi đua toàn quốc' khi có sáng kiến đã được áp dụng hiệu quả và có khả năng nhân rộng trong toàn quốc.\nCá nhân được tặng danh hiệu 'Chiến sĩ thi đua toàn quốc' khi có nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo được đánh giá hiệu quả."
+  },
+  {
+    "input": "'Bằng khen của Thủ tướng Chính phủ' cho tập thể theo quy định: Tập thể gương mẫu chấp hành tốt chủ trương của Đảng, chính sách, pháp luật của Nhà nước; nội bộ đoàn kết; lập được thành tích đột xuất, có phạm vi ảnh hưởng trong bộ, ban, ngành, tỉnh; hoặc có đóng góp vào sự phát triển kinh tế - xã hội, quốc phòng, an ninh; hoặc có thành tích xuất sắc tiêu biểu được bình xét trong cụm, khối thi đua; hoặc có thành tích xuất sắc trong phục vụ nhiệm vụ chính trị của Đảng, Nhà nước.",
+    "output": "Tập thể được tặng 'Bằng khen của Thủ tướng Chính phủ' khi gương mẫu chấp hành tốt chủ trương của Đảng, chính sách, pháp luật của Nhà nước.\nTập thể được tặng 'Bằng khen của Thủ tướng Chính phủ' khi nội bộ đoàn kết.\nTập thể được tặng 'Bằng khen của Thủ tướng Chính phủ' khi lập được thành tích đột xuất, có phạm vi ảnh hưởng trong bộ, ban, ngành, tỉnh.\nTập thể được tặng 'Bằng khen của Thủ tướng Chính phủ' khi có đóng góp vào sự phát triển kinh tế - xã hội, quốc phòng, an ninh.\nTập thể được tặng 'Bằng khen của Thủ tướng Chính phủ' khi có thành tích xuất sắc tiêu biểu được bình xét trong cụm, khối thi đua.\nTập thể được tặng 'Bằng khen của Thủ tướng Chính phủ' khi có thành tích xuất sắc trong phục vụ nhiệm vụ chính trị của Đảng, Nhà nước."
+  },
+  {
+    "input": "Danh hiệu 'Cờ thi đua của Chính phủ' theo quy định: Tập thể có thành tích xuất sắc, hoàn thành vượt các chỉ tiêu thi đua và nhiệm vụ được giao trong năm; nội bộ đoàn kết; tổ chức đảng, đoàn thể trong sạch, vững mạnh; đi đầu trong việc thực hành tiết kiệm, chống lãng phí, phòng, chống tham nhũng; có thành tích xuất sắc trong phát triển kinh tế - xã hội, bảo đảm quốc phòng, an ninh.",
+    "output": "Tập thể được tặng danh hiệu 'Cờ thi đua của Chính phủ' khi có thành tích xuất sắc, hoàn thành vượt các chỉ tiêu thi đua và nhiệm vụ được giao trong năm.\nTập thể được tặng danh hiệu 'Cờ thi đua của Chính phủ' khi nội bộ đoàn kết.\nTập thể được tặng danh hiệu 'Cờ thi đua của Chính phủ' khi tổ chức đảng, đoàn thể trong sạch, vững mạnh.\nTập thể được tặng danh hiệu 'Cờ thi đua của Chính phủ' khi đi đầu trong việc thực hành tiết kiệm, chống lãng phí, phòng, chống tham nhũng.\nTập thể được tặng danh hiệu 'Cờ thi đua của Chính phủ' khi có thành tích xuất sắc trong phát triển kinh tế - xã hội, bảo đảm quốc phòng, an ninh."
+  },
+  {
+    "input": "'Bằng khen của Bộ trưởng' (ví dụ Bộ Quốc phòng) cho cá nhân: Có thành tích xuất sắc được bình xét trong phong trào thi đua; lập được thành tích xuất sắc đột xuất; có đóng góp tích cực đối với quốc phòng, an ninh, ứng dụng tiến bộ khoa học, kỹ thuật; có 02 lần liên tục được tặng danh hiệu 'Chiến sĩ thi đua cơ sở' hoặc có từ 02 năm liên tục trở lên được công nhận hoàn thành xuất sắc nhiệm vụ.",
+    "output": "Cá nhân được tặng 'Bằng khen của Bộ trưởng' khi có thành tích xuất sắc được bình xét trong phong trào thi đua.\nCá nhân được tặng 'Bằng khen của Bộ trưởng' khi lập được thành tích xuất sắc đột xuất.\nCá nhân được tặng 'Bằng khen của Bộ trưởng' khi có đóng góp tích cực đối với quốc phòng, an ninh, ứng dụng tiến bộ khoa học, kỹ thuật.\nCá nhân được tặng 'Bằng khen của Bộ trưởng' khi có 02 lần liên tục được tặng danh hiệu 'Chiến sĩ thi đua cơ sở' hoặc có từ 02 năm liên tục trở lên được công nhận hoàn thành xuất sắc nhiệm vụ."
+  },
+  {
+    "input": "'Huân chương Lao động' hạng ba cho tập thể: Có 5 năm liên tục đạt danh hiệu 'Tập thể lao động xuất sắc' hoặc 'Đơn vị quyết thắng'; có một lần được tặng Cờ thi đua cấp bộ, ngành, tỉnh, đoàn thể trung ương hoặc một lần được tặng 'Bằng khen của Thủ tướng Chính phủ'; hoặc lập được thành tích xuất sắc đột xuất.",
+    "output": "Tập thể được tặng 'Huân chương Lao động' hạng ba khi có 5 năm liên tục đạt danh hiệu 'Tập thể lao động xuất sắc' hoặc 'Đơn vị quyết thắng'.\nTập thể được tặng 'Huân chương Lao động' hạng ba khi có một lần được tặng Cờ thi đua cấp bộ, ngành, tỉnh, đoàn thể trung ương hoặc một lần được tặng 'Bằng khen của Thủ tướng Chính phủ'.\nTập thể được tặng 'Huân chương Lao động' hạng ba khi lập được thành tích xuất sắc đột xuất."
+  },
+  {
+    "input": "Giấy khen của Thủ trưởng cơ quan chuyên môn thuộc Ủy ban nhân dân tỉnh cho tập thể: Hoàn thành tốt nhiệm vụ trở lên; nội bộ đoàn kết; thực hiện tốt pháp luật về phòng, chống tham nhũng, thực hành tiết kiệm, chống lãng phí; có thành tích xuất sắc được bình xét trong các phong trào thi đua; lập được thành tích xuất sắc đột xuất có ảnh hưởng ở một trong các lĩnh vực thuộc phạm vi quản lý.",
+    "output": "Tập thể được tặng Giấy khen của Thủ trưởng cơ quan chuyên môn thuộc Ủy ban nhân dân tỉnh khi hoàn thành tốt nhiệm vụ trở lên.\nTập thể được tặng Giấy khen của Thủ trưởng cơ quan chuyên môn thuộc Ủy ban nhân dân tỉnh khi nội bộ đoàn kết.\nTập thể được tặng Giấy khen của Thủ trưởng cơ quan chuyên môn thuộc Ủy ban nhân dân tỉnh khi thực hiện tốt pháp luật về phòng, chống tham nhũng, thực hành tiết kiệm, chống lãng phí.\nTập thể được tặng Giấy khen của Thủ trưởng cơ quan chuyên môn thuộc Ủy ban nhân dân tỉnh khi có thành tích xuất sắc được bình xét trong các phong trào thi đua.\nTập thể được tặng Giấy khen của Thủ trưởng cơ quan chuyên môn thuộc Ủy ban nhân dân tỉnh khi lập được thành tích xuất sắc đột xuất có ảnh hưởng ở một trong các lĩnh vực thuộc phạm vi quản lý."
+  },
+  {
+    "input": "Giấy khen của Chủ tịch Ủy ban nhân dân cấp xã cho tập thể: Hoàn thành tốt nhiệm vụ trở lên; nội bộ đoàn kết; thực hiện tốt chế độ, chính sách đối với cán bộ, công chức, viên chức, người lao động; có thành tích xuất sắc trong thực hiện nhiệm vụ khi sơ kết, tổng kết chỉ thị, nghị quyết của Đảng, luật, pháp lệnh, nghị định, chương trình theo Kế hoạch của cấp xã.",
+    "output": "Tập thể được tặng Giấy khen của Chủ tịch Ủy ban nhân dân cấp xã khi hoàn thành tốt nhiệm vụ trở lên.\nTập thể được tặng Giấy khen của Chủ tịch Ủy ban nhân dân cấp xã khi nội bộ đoàn kết.\nTập thể được tặng Giấy khen của Chủ tịch Ủy ban nhân dân cấp xã khi thực hiện tốt chế độ, chính sách đối với cán bộ, công chức, viên chức, người lao động.\nTập thể được tặng Giấy khen của Chủ tịch Ủy ban nhân dân cấp xã khi có thành tích xuất sắc trong thực hiện nhiệm vụ khi sơ kết, tổng kết chỉ thị, nghị quyết của Đảng, luật, pháp lệnh, nghị định, chương trình theo Kế hoạch của cấp xã."
+  },
+  {
+    "input": "Danh hiệu 'Tập thể lao động xuất sắc' (trích Điều 27 Luật Thi đua, Khen thưởng): Tập thể hoàn thành xuất sắc nhiệm vụ; tích cực tham gia phong trào thi đua; có 100% cá nhân hoàn thành nhiệm vụ, trong đó ít nhất 70% đạt 'Lao động tiên tiến'; có cá nhân đạt 'Chiến sĩ thi đua cơ sở'; nội bộ đoàn kết, chấp hành tốt chủ trương, chính sách pháp luật.",
+    "output": "Tập thể được tặng danh hiệu 'Tập thể lao động xuất sắc' khi hoàn thành xuất sắc nhiệm vụ.\nTập thể được tặng danh hiệu 'Tập thể lao động xuất sắc' khi tích cực tham gia phong trào thi đua.\nTập thể được tặng danh hiệu 'Tập thể lao động xuất sắc' khi có 100% cá nhân hoàn thành nhiệm vụ.\nTập thể được tặng danh hiệu 'Tập thể lao động xuất sắc' khi có ít nhất 70% cá nhân đạt 'Lao động tiên tiến'.\nTập thể được tặng danh hiệu 'Tập thể lao động xuất sắc' khi có cá nhân đạt 'Chiến sĩ thi đua cơ sở'.\nTập thể được tặng danh hiệu 'Tập thể lao động xuất sắc' khi nội bộ đoàn kết, chấp hành tốt chủ trương, chính sách pháp luật."
+  },
+  {
+    "input": "Danh hiệu 'Tập thể lao động tiên tiến' (trích Điều 12): Tập thể hoàn thành tốt nhiệm vụ theo kế hoạch; có phong trào thi đua thường xuyên, thiết thực, hiệu quả; có trên 50% cá nhân đạt 'Lao động tiên tiến'; không có cá nhân bị kỷ luật từ cảnh cáo trở lên.",
+    "output": "Tập thể được tặng danh hiệu 'Tập thể lao động tiên tiến' khi hoàn thành tốt nhiệm vụ theo kế hoạch.\nTập thể được tặng danh hiệu 'Tập thể lao động tiên tiến' khi có phong trào thi đua thường xuyên, thiết thực, hiệu quả.\nTập thể được tặng danh hiệu 'Tập thể lao động tiên tiến' khi có trên 50% cá nhân đạt 'Lao động tiên tiến'.\nTập thể được tặng danh hiệu 'Tập thể lao động tiên tiến' khi không có cá nhân bị kỷ luật từ cảnh cáo trở lên."
+  },
+  {
+    "input": "Danh hiệu 'Lao động tiên tiến' (trích Chương III): Cá nhân gương mẫu chấp hành tốt chủ trương của Đảng, chính sách pháp luật; có đạo đức, lối sống lành mạnh; được đánh giá hoàn thành tốt nhiệm vụ trở lên; tích cực tham gia phong trào thi đua.",
+    "output": "Cá nhân được tặng danh hiệu 'Lao động tiên tiến' khi gương mẫu chấp hành tốt chủ trương của Đảng, chính sách pháp luật.\nCá nhân được tặng danh hiệu 'Lao động tiên tiến' khi có đạo đức, lối sống lành mạnh.\nCá nhân được tặng danh hiệu 'Lao động tiên tiến' khi được đánh giá hoàn thành tốt nhiệm vụ trở lên.\nCá nhân được tặng danh hiệu 'Lao động tiên tiến' khi tích cực tham gia phong trào thi đua."
+  },
+  {
+    "input": "Danh hiệu 'Chiến sĩ thi đua cơ sở' (trích Luật 06/2026/QH16): Cá nhân hoàn thành xuất sắc nhiệm vụ; hoặc đạt 'Lao động tiên tiến'/'Chiến sĩ tiên tiến' và có sáng kiến được công nhận; hoặc có nhiệm vụ khoa học công nghệ hiệu quả; hoặc mưu trí sáng tạo trong chiến đấu.",
+    "output": "Cá nhân được tặng danh hiệu 'Chiến sĩ thi đua cơ sở' khi hoàn thành xuất sắc nhiệm vụ.\nCá nhân được tặng danh hiệu 'Chiến sĩ thi đua cơ sở' khi đạt 'Lao động tiên tiến' hoặc 'Chiến sĩ tiên tiến' và có sáng kiến được công nhận.\nCá nhân được tặng danh hiệu 'Chiến sĩ thi đua cơ sở' khi có nhiệm vụ khoa học công nghệ hiệu quả.\nCá nhân được tặng danh hiệu 'Chiến sĩ thi đua cơ sở' khi mưu trí sáng tạo trong chiến đấu."
+  },
+  {
+    "input": "Danh hiệu 'Chiến sĩ thi đua toàn quốc': Cá nhân có thành tích xuất sắc tiêu biểu; có 02 lần liên tục đạt 'Chiến sĩ thi đua Bộ, ban, ngành, tỉnh'; có sáng kiến nhân rộng toàn quốc hoặc nhiệm vụ khoa học công nghệ hiệu quả.",
+    "output": "Cá nhân được tặng danh hiệu 'Chiến sĩ thi đua toàn quốc' khi có thành tích xuất sắc tiêu biểu.\nCá nhân được tặng danh hiệu 'Chiến sĩ thi đua toàn quốc' khi có 02 lần liên tục đạt 'Chiến sĩ thi đua Bộ, ban, ngành, tỉnh'.\nCá nhân được tặng danh hiệu 'Chiến sĩ thi đua toàn quốc' khi có sáng kiến nhân rộng toàn quốc hoặc nhiệm vụ khoa học công nghệ hiệu quả."
+  },
+  {
+    "input": "'Bằng khen của Thủ tướng Chính phủ' cho tập thể: Gương mẫu chấp hành chủ trương, chính sách pháp luật; nội bộ đoàn kết; lập thành tích đột xuất có phạm vi ảnh hưởng; hoặc có đóng góp phát triển kinh tế - xã hội; hoặc có thành tích xuất sắc tiêu biểu trong cụm, khối thi đua; hoặc phục vụ nhiệm vụ chính trị.",
+    "output": "Tập thể được tặng 'Bằng khen của Thủ tướng Chính phủ' khi gương mẫu chấp hành chủ trương, chính sách pháp luật.\nTập thể được tặng 'Bằng khen của Thủ tướng Chính phủ' khi nội bộ đoàn kết.\nTập thể được tặng 'Bằng khen của Thủ tướng Chính phủ' khi lập thành tích đột xuất có phạm vi ảnh hưởng.\nTập thể được tặng 'Bằng khen của Thủ tướng Chính phủ' khi có đóng góp phát triển kinh tế - xã hội.\nTập thể được tặng 'Bằng khen của Thủ tướng Chính phủ' khi có thành tích xuất sắc tiêu biểu trong cụm, khối thi đua.\nTập thể được tặng 'Bằng khen của Thủ tướng Chính phủ' khi phục vụ nhiệm vụ chính trị."
+  },
+  {
+    "input": "Danh hiệu 'Cờ thi đua của Chính phủ': Tập thể có thành tích xuất sắc, hoàn thành vượt chỉ tiêu; nội bộ đoàn kết; tổ chức đảng trong sạch vững mạnh; đi đầu thực hành tiết kiệm, chống tham nhũng; có thành tích phát triển kinh tế - xã hội, bảo đảm quốc phòng an ninh.",
+    "output": "Tập thể được tặng danh hiệu 'Cờ thi đua của Chính phủ' khi có thành tích xuất sắc, hoàn thành vượt chỉ tiêu.\nTập thể được tặng danh hiệu 'Cờ thi đua của Chính phủ' khi nội bộ đoàn kết.\nTập thể được tặng danh hiệu 'Cờ thi đua của Chính phủ' khi tổ chức đảng trong sạch vững mạnh.\nTập thể được tặng danh hiệu 'Cờ thi đua của Chính phủ' khi đi đầu thực hành tiết kiệm, chống tham nhũng.\nTập thể được tặng danh hiệu 'Cờ thi đua của Chính phủ' khi có thành tích phát triển kinh tế - xã hội, bảo đảm quốc phòng an ninh."
+  },
+  {
+    "input": "'Bằng khen của Bộ trưởng' cho cá nhân: Có thành tích xuất sắc trong phong trào thi đua; lập thành tích đột xuất; có đóng góp tích cực; có 02 lần liên tục đạt 'Chiến sĩ thi đua cơ sở' hoặc 02 năm liên tục hoàn thành xuất sắc nhiệm vụ.",
+    "output": "Cá nhân được tặng 'Bằng khen của Bộ trưởng' khi có thành tích xuất sắc trong phong trào thi đua.\nCá nhân được tặng 'Bằng khen của Bộ trưởng' khi lập thành tích đột xuất.\nCá nhân được tặng 'Bằng khen của Bộ trưởng' khi có đóng góp tích cực.\nCá nhân được tặng 'Bằng khen của Bộ trưởng' khi có 02 lần liên tục đạt 'Chiến sĩ thi đua cơ sở' hoặc 02 năm liên tục hoàn thành xuất sắc nhiệm vụ."
+  },
+  {
+    "input": "'Huân chương Lao động' hạng ba cho tập thể: 5 năm liên tục đạt 'Tập thể lao động xuất sắc' hoặc 'Đơn vị quyết thắng'; có 01 lần được tặng Cờ thi đua cấp bộ hoặc 'Bằng khen của Thủ tướng Chính phủ'; hoặc lập thành tích xuất sắc đột xuất.",
+    "output": "Tập thể được tặng 'Huân chương Lao động' hạng ba khi 5 năm liên tục đạt 'Tập thể lao động xuất sắc' hoặc 'Đơn vị quyết thắng'.\nTập thể được tặng 'Huân chương Lao động' hạng ba khi có 01 lần được tặng Cờ thi đua cấp bộ hoặc 'Bằng khen của Thủ tướng Chính phủ'.\nTập thể được tặng 'Huân chương Lao động' hạng ba khi lập thành tích xuất sắc đột xuất."
+  },
+  {
+    "input": "Giấy khen của Thủ trưởng cơ quan chuyên môn thuộc UBND tỉnh cho tập thể: Hoàn thành tốt nhiệm vụ; nội bộ đoàn kết; thực hiện tốt pháp luật về phòng chống tham nhũng; có thành tích xuất sắc trong phong trào thi đua; lập thành tích đột xuất.",
+    "output": "Tập thể được tặng Giấy khen của Thủ trưởng cơ quan chuyên môn thuộc UBND tỉnh khi hoàn thành tốt nhiệm vụ.\nTập thể được tặng Giấy khen của Thủ trưởng cơ quan chuyên môn thuộc UBND tỉnh khi nội bộ đoàn kết.\nTập thể được tặng Giấy khen của Thủ trưởng cơ quan chuyên môn thuộc UBND tỉnh khi thực hiện tốt pháp luật về phòng chống tham nhũng.\nTập thể được tặng Giấy khen của Thủ trưởng cơ quan chuyên môn thuộc UBND tỉnh khi có thành tích xuất sắc trong phong trào thi đua.\nTập thể được tặng Giấy khen của Thủ trưởng cơ quan chuyên môn thuộc UBND tỉnh khi lập thành tích đột xuất."
+  },
+  {
+    "input": "Giấy khen của Chủ tịch UBND cấp xã cho tập thể: Hoàn thành tốt nhiệm vụ; nội bộ đoàn kết; thực hiện tốt chế độ chính sách; có thành tích xuất sắc khi sơ kết, tổng kết chỉ thị, nghị quyết.",
+    "output": "Tập thể được tặng Giấy khen của Chủ tịch UBND cấp xã khi hoàn thành tốt nhiệm vụ.\nTập thể được tặng Giấy khen của Chủ tịch UBND cấp xã khi nội bộ đoàn kết.\nTập thể được tặng Giấy khen của Chủ tịch UBND cấp xã khi thực hiện tốt chế độ chính sách.\nTập thể được tặng Giấy khen của Chủ tịch UBND cấp xã khi có thành tích xuất sắc khi sơ kết, tổng kết chỉ thị, nghị quyết."
+  }
+]
