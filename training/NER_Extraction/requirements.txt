@@ -1,0 +1,8 @@
+gliner
+torch
+transformers
+datasets
+pyyaml
+numpy
+scikit-learn
+accelerate

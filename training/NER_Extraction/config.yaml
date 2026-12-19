@@ -1,0 +1,33 @@
+project:
+  name: NER_Extraction
+  seed: 42
+
+data:
+  train_path: dataset/train.json
+  valid_path: dataset/valid.json
+  test_path: dataset/test.json
+
+model:
+  pretrained_model: urchade/gliner_multi-v2.1
+  labels:
+    - CA_NHAN
+    - TO_CHUC
+    - CO_QUAN_NHA_NUOC
+    - TAP_THE
+    - DANH_HIEU_THI_DUA
+    - HINH_THUC_KHEN_THUONG
+    - VAN_BAN_PHAP_LUAT
+    - DIA_DIEM
+    - CHUC_VU
+  threshold: 0.5
+
+training:
+  output_dir: outputs/checkpoints
+  epochs: 10
+  batch_size: 4
+  eval_batch_size: 4
+  learning_rate: 0.00005
+  weight_decay: 0.01
+  warmup_ratio: 0.1
+  logging_steps: 50
+  save_best: true
